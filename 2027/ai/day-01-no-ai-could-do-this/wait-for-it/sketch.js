@@ -58,7 +58,7 @@ function draw() {
 function build({ width, height, settings, palette }) {
   w = width;
   h = height;
-  colors = palette.colors;
+  colors = Piece.lightAt(2, palette.colors);
   turned = 0;
   speed = 1;
   pushed = 0;

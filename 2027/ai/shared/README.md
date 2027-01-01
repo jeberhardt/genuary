@@ -43,6 +43,7 @@ function draw() {
 - **`step(values)`** moves the piece on by one frame. Leave it out if the piece doesn't move.
 - **`tap(x, y, number)`** responds to a tap or click, in canvas pixels. Taps are recorded and replayed for you.
 - **`render(values)`** draws the current frame. It must not change any state or use chance, because frames are skipped during a replay. If a piece builds up marks over time, draw them in `step` onto a `createGraphics()` layer and show that layer here.
+- **`Piece.lightAt(index, palette.colors)`** is for pieces with paper or labels in them. It puts the lightest colour at that index and the darkest last, so writing stays readable in every palette.
 - **`Piece.chance('name')`** starts the recorded chance for one decision. Call it before using `random()` or `noise()`, with a different name for each decision.
 
 Resizing the window, changing a setting and opening a saved piece all replay from frame 0, so keep `step` light enough to run `length` times in a few seconds, or make `length` shorter.
