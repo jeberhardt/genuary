@@ -19,3 +19,4 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | 1 | Wet Paint | Supergraphics, fingers in wet paint | Thin-film flow, where speed goes with thickness squared | Smudging a lit height map | Broad curved bands across the whole wall, with a sign taped on |
 | 1 | Nothing to Read | Asemic writing | Zipf's law | Splines drawn with a broad-nib pen, written live | Ruled page of handwriting, read left to right |
 | 1 | Not a Robot | CAPTCHA tests | Cosine similarity | Things built from simple pieces, sorted by comparing numbers | A heading and a button over a grid of small pictures |
+| 1 | Wait for It | Gear trains, Arthur Ganson’s Machine with Concrete | Exponential growth of gear ratios | Meshing gears placed by trial and backtracking | One chain winding round the edges and in to the middle |
