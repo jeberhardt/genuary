@@ -27,7 +27,7 @@ function readSketch(dir) {
     href: path.split('/').map(encodeURIComponent).join('/') + '/',
     title: title || escapeHtml(basename(dir)),
     day: day ? Number(day) : null,
-    year: path.match(/^(\d{4})\//)?.[1] ?? '2025', // the first sketches predate the year folders
+    year: path.split('/')[0], // sketches live in a folder named for their year
     preview: existsSync(join(dir, 'preview.png')),
   };
 }
