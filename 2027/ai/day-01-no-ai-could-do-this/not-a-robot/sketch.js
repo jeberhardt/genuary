@@ -111,7 +111,7 @@ function draw() {
 // ---- Building ---------------------------------------------------------------------------------
 
 function build({ width: w, height: h, settings, palette }) {
-  colors = palette.colors;
+  colors = Piece.lightAt(2, palette.colors);
   Piece.chance('grain');
   paperGrain = Grain.tile(colors[4], 0.3, 0.16);
   inkGrain = Grain.tile(colors[0], 0.2, 0.4);

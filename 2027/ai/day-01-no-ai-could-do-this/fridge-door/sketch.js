@@ -60,7 +60,7 @@ function draw() {
 // ---- Building ---------------------------------------------------------------------------------
 
 function build({ width: w, height: h, settings, palette }) {
-  colors = palette.colors;
+  colors = Piece.lightAt(3, palette.colors);
   unit = Math.sqrt(w * h);
   density = pixelDensity();
   age = settings.age;

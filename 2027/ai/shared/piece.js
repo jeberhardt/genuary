@@ -373,5 +373,17 @@ window.Piece = (() => {
 
   const recorded = () => structuredClone(values);
 
-  return { setup, draw: drawFrame, chance, apply, values: recorded };
+  // For pieces with paper or labels in them: puts the lightest colour at `light` and the darkest last,
+  // whichever palette is chosen. A palette already in that order comes back as it was.
+  function lightAt(light, colors) {
+    const bright = (hex) => [[1, 0.299], [3, 0.587], [5, 0.114]]
+      .reduce((sum, [i, share]) => sum + parseInt(hex.slice(i, i + 2), 16) * share, 0);
+    const list = [...colors];
+    const swap = (from, to) => { [list[from], list[to]] = [list[to], list[from]]; };
+    swap(list.indexOf([...list].sort((a, b) => bright(b) - bright(a))[0]), light);
+    swap(list.indexOf([...list].sort((a, b) => bright(a) - bright(b))[0]), list.length - 1);
+    return list;
+  }
+
+  return { setup, draw: drawFrame, chance, apply, values: recorded, lightAt };
 })();
