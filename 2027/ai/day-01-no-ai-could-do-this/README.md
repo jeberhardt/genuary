@@ -1,6 +1,6 @@
 # Day 1: No AI could do this
 
-Fourteen answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
+Fifteen answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
 
 | Idea | Why no AI could do it | Preview values |
 | --- | --- | --- |
@@ -18,6 +18,7 @@ Fourteen answers to one theme, each with its own page. The day's page opens one 
 | [Nothing to Read](nothing-to-read/) | There is no meaning in it to find | Seed 1, frame 700 |
 | [Not a Robot](not-a-robot/) | The questions have no right answer, only how it feels to you | Seed 2, frame 500 |
 | [Wait for It](wait-for-it/) | Being fast doesn’t help when all there is to do is wait | Seed 3, frame 900 |
+| [Fridge Door](fridge-door/) | They are loved for who made them, not for how good they are | Seed 1, frame 300 |
 
 Every preview is 800 × 800 at pixel density 1, with the idea's own palette, the starting settings, no taps and version 1. The day's preview is a strip from each.
 
