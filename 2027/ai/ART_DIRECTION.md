@@ -153,11 +153,13 @@ In practice:
 
 ## What the viewer sees
 
+- **Text on each sketch's page** explains how the sketch represents that day's theme.
 - **The rules** are documented somewhere the viewer can read them.
 - **The values used to create the piece** are visible on each piece.
 
 In practice:
 
+- Name the theme, then explain the link in a few plain sentences that make sense without knowing the code. Describe what the viewer can actually see.
 - Write the rules in plain language, including where chance enters, and make them reachable from the piece itself.
 - Show the current values, such as the seed, palette and settings, and update them when they change. Together they should be enough to reproduce the piece.
 
