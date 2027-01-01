@@ -34,6 +34,7 @@ function setup() {
     day: 1,
     title: 'A Ring for Every Beat',
     theme: 'No AI could do this.',
+    meaning: 'A tree adds a ring each year. This one adds a ring each time a heart beats, and an AI doesn’t have a heart. A made-up one keeps time until you tap along with yours, and then the rings are really yours.',
     hint: 'Find your pulse at your wrist or neck, then tap the tree each time your heart beats.',
     palette: { name: 'Heartwood', colors: ['#BFD7E6', '#E2415A', '#FF9A62', '#FBE2BC', '#3A1228'] },
     settings: [

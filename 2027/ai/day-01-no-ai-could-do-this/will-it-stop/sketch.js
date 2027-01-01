@@ -25,6 +25,7 @@ function setup() {
     day: 1,
     title: 'Will It Stop?',
     theme: 'No AI could do this.',
+    meaning: 'Each strip is a small computer program running. It is proven that no method, and so no AI, can look at every possible program and say whether it will ever stop. All anyone can do is let it run and watch.',
     hint: 'Guess whether a strip will stop. Tap it to cut it off and load a new program.',
     palette: { name: 'Punch Card', colors: ['#F2E6C4', '#E8623A', '#3F8F8B', '#E9A6B3', '#22243D'] },
     settings: [

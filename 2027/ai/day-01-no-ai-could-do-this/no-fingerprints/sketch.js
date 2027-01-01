@@ -26,6 +26,7 @@ function setup() {
     day: 1,
     title: 'No Fingerprints',
     theme: 'No AI could do this.',
+    meaning: 'A fingerprint is proof that somebody was there. An AI has read about touching things and has never touched one, so the prints here are all invented. The only real ones are on your screen.',
     hint: 'Tap anywhere to leave a print.',
     palette: { name: 'Evidence', colors: ['#F7F1E1', '#FF7A3D', '#2D6CDF', '#E23E7A', '#14213D'] },
     settings: [

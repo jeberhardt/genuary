@@ -37,6 +37,7 @@ function setup() {
     day: 1,
     title: 'Made by Hand',
     theme: 'No AI could do this.',
+    meaning: 'Nearly all real crochet is still worked by hand, one stitch at a time, because machines struggle with it. An AI can work out how the ruffles fold, as this does, but it can’t pick up a hook and make you one.',
     hint: 'Tap the crochet to push it. It springs back into different folds.',
     palette: { name: 'Yarn Basket', colors: ['#33224A', '#FF6B57', '#3CB8B2', '#F7B92E', '#FFF1DC'] },
     settings: [
