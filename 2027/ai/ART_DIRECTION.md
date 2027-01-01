@@ -47,6 +47,17 @@ In practice:
 - Name the concept in the rules shown to the viewer, and explain in plain language what it does in the piece.
 - Vary the concepts across the month.
 
+## Design patterns from around the world
+
+Sketches also incorporate well-documented design patterns from around the world, where applicable.
+
+In practice:
+
+- Use a pattern when it suits the day's theme or its mathematical concept. Not every sketch needs one.
+- Check how the pattern is built against a reliable source, and follow its real construction rather than an approximation of its look.
+- Name the pattern, where it comes from and the source in the rules shown to the viewer.
+- Be careful with patterns that have sacred or restricted meanings, and choose another if in doubt.
+
 ## Across the month
 
 The 31 sketches share a thread, with varied results. The palettes, the grain and the control panel stay constant, and each day has a different idea and technique.
