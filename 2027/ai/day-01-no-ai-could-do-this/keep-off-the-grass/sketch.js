@@ -6,6 +6,7 @@ const POINTS = 170000; // about how many points are drawn
 const PACE = 0.55; // squares walked in a frame
 const FOOT = 0.07; // how much one step wears the ground
 const BLUR = 3; // frames between two looks at the ground
+const QUIET = 180; // frames without a footstep before new grass comes up
 const CROWDED = 16; // the most gates there can be
 
 let w;
@@ -20,6 +21,9 @@ let pull; // how much every square attracts people
 let sight; // how far people see a path, in squares
 let taste; // how much they care about paths
 let regrow; // part of the wear that is left after a frame
+let sprout; // frames new grass takes to cover bare ground
+let lastStep; // the frame of the last footstep on every square
+let tufts; // where the new grass comes up in every square
 let stripes; // how closely the stripes in the grass follow each other
 let gates;
 let people;
@@ -30,12 +34,13 @@ let context2;
 let image;
 let inks;
 let seen; // the wear when people last looked
+let fresh; // how far new grass had come up at that look, from 0 to 1
 let stale; // whether the ground has to be drawn again
 let fine; // points drawn across one square
 
 function setup() {
   Piece.setup({
-    version: '1',
+    version: '2',
     day: 1,
     title: 'Keep Off the Grass',
     theme: 'No AI could do this.',
@@ -48,7 +53,7 @@ function setup() {
     ],
     rules: [
       'Each person walks from one gate to another. They head for their gate, but they are also drawn to worn ground nearby.',
-      'Every step wears the grass down. Where nobody walks, it slowly grows back.',
+      'Every step wears the grass down. Where nobody has walked for a few seconds, new grass comes up in tufts, until the ground is green again.',
       'Those are all the rules. Direct paths appear first. Then paths that lie close together pull at each other and join, so that everyone walks a little further on a better path.',
       'The cream and orange ground is the most worn. The stripes in the grass show how strongly each place attracts people, like the height lines on a map.',
       'The mathematics is an active walker model, in which walkers change the ground and the ground changes their walk. It follows “Modelling the evolution of human trail systems” by Dirk Helbing, Joachim Keltsch and Péter Molnár (Nature, 1997): arxiv.org/abs/cond-mat/9805158',
@@ -57,7 +62,7 @@ function setup() {
     ],
     chances: [
       'Gates: how many there are, where they stand and how busy each one is.',
-      'People: how large the field is, how far they see a path, how much they like one, and how quickly the grass grows. Also how close together the stripes are.',
+      'People: how large the field is, how far they see a path, how much they like one, and how quickly the grass grows and where its tufts come up. Also how close together the stripes are.',
       'Walks: who goes where, and which gates close and open.',
       'Grain: the specks in the ground.',
     ],
@@ -88,6 +93,8 @@ function build({ width, height, settings, palette }) {
   worn = new Float32Array(cols * rows);
   pull = new Float32Array(cols * rows);
   seen = new Float32Array(cols * rows);
+  lastStep = new Float32Array(cols * rows).fill(-QUIET);
+  fresh = new Float32Array(cols * rows);
   stale = true;
   fine = Math.max(2, Math.round(Math.sqrt(POINTS / (cols * rows))));
   picture = document.createElement('canvas');
@@ -101,7 +108,9 @@ function build({ width, height, settings, palette }) {
   sight = random([3, 4.5, 6, 8]);
   taste = random([1.5, 2.5, 4]);
   stripes = random([0.8, 1.3, 1.9]);
+  sprout = 1200 / settings.grass;
   regrow = 1 - settings.grass * random(0.0003, 0.0007);
+  tufts = Array.from(worn, () => [random(0.2, 0.8), random(0.2, 0.8)]);
 
   Piece.chance('gates');
   placeGates();
@@ -171,7 +180,10 @@ function sendOff(one) {
 
 function step() {
   now += 1;
-  for (let i = 0; i < worn.length; i += 1) worn[i] *= regrow;
+  for (let i = 0; i < worn.length; i += 1) {
+    worn[i] *= regrow;
+    if (now - lastStep[i] > QUIET + sprout) worn[i] = 0; // the grass is back
+  }
   if (now % BLUR === 1) spread();
   for (const one of people) walk(one);
   if (now >= nextChange) {
@@ -217,7 +229,9 @@ function tread(x, y) {
   const fy = Math.max(0, Math.min(1, y - 0.5 - j));
   for (let n = 0; n < 4; n += 1) {
     const k = (j + (n >> 1)) * cols + i + (n % 2);
-    worn[k] += (1 - worn[k]) * FOOT * (n % 2 ? fx : 1 - fx) * (n >> 1 ? fy : 1 - fy);
+    const weight = (n % 2 ? fx : 1 - fx) * (n >> 1 ? fy : 1 - fy);
+    worn[k] += (1 - worn[k]) * FOOT * weight;
+    if (weight > 0.1) lastStep[k] = now;
   }
 }
 
@@ -240,6 +254,7 @@ function spread() {
   const catchUp = now > 1 ? 0.12 : 1; // so that the stripes drift instead of jumping
   for (let i = 0; i < pull.length; i += 1) pull[i] += (two[i] - pull[i]) * catchUp;
   seen.set(worn);
+  for (let i = 0; i < fresh.length; i += 1) fresh[i] = constrain((now - lastStep[i] - QUIET) / sprout, 0, 1);
   stale = true;
 }
 
@@ -294,8 +309,10 @@ function drawGround() {
   for (let y = 0; y < picture.height; y += 1) {
     for (let x = 0; x < wide; x += 1) {
       const wear = between(seen, x, y);
+      const grown = wear > 0.2 && isGrass(x, y);
       let ink = Math.floor(-Math.log(between(pull, x, y) + 1e-20) * stripes) % 2;
-      if (wear > 0.55) ink = 3;
+      if (grown) ink = 1;
+      else if (wear > 0.55) ink = 3;
       else if (wear > 0.2) ink = 2;
       const k = (y * wide + x) * 4;
       image.data[k] = inks[ink][0];
@@ -305,6 +322,23 @@ function drawGround() {
     }
   }
   context2.putImageData(image, 0, 0);
+}
+
+// Whether new grass has come up at a fine point. Every quiet square has a round tuft that grows until
+// it covers the square.
+function isGrass(x, y) {
+  const fx = (x + 0.5) / fine;
+  const fy = (y + 0.5) / fine;
+  const i = Math.min(cols - 1, Math.floor(fx));
+  const j = Math.min(rows - 1, Math.floor(fy));
+  for (let b = Math.max(0, j - 1); b <= Math.min(rows - 1, j + 1); b += 1) {
+    for (let a = Math.max(0, i - 1); a <= Math.min(cols - 1, i + 1); a += 1) {
+      const k = b * cols + a;
+      const size = fresh[k];
+      if (size && (fx - a - tufts[k][0]) ** 2 + (fy - b - tufts[k][1]) ** 2 < size * size) return true;
+    }
+  }
+  return false;
 }
 
 // The value at a fine point, blended from the four squares around it.
