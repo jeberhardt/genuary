@@ -8,7 +8,7 @@ Each section states the direction first. Points under "In practice" are Claude's
 
 Every sketch starts with a rule, or a set of rules, that determines the design. The sketches should be truly generative art: the rules create the visuals, rather than varying a scene that was drawn by hand. This applies to sketches made after the first 15 for day 1, which stay as they are.
 
-"Nobody Drew That" is the example to follow, because a clear set of rules creates its visuals. "Feels like Tuesday" is the example to avoid, because no clear rule decides which images it uses.
+"Nobody Drew That" is the example to follow, because a clear set of rules creates its visuals. The "feel like Tuesday" images in "Not a Robot" are the example to avoid, because no clear rule decides which ones appear.
 
 In practice:
 
