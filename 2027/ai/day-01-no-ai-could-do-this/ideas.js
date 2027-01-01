@@ -11,5 +11,6 @@ window.DAY = {
     { folder: 'made-by-hand', title: 'Made by Hand', about: 'Crochet that ruffles by itself. Nearly all real crochet is still worked by hand.' },
     { folder: 'no-fingerprints', title: 'No Fingerprints', about: 'An AI has never touched anything. Each tap leaves a print.' },
     { folder: 'keep-them-up', title: 'Keep Them Up', about: 'Juggling takes two hands. No two throws are the same, and the picture is what they leave behind.' },
+    { folder: 'before-it-melts', title: 'Before It Melts', about: 'Ice pops in the sun. An AI can work out how they melt, and never gets to taste one.' },
   ],
 };

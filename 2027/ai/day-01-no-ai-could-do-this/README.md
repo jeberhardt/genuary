@@ -1,6 +1,6 @@
 # Day 1: No AI could do this
 
-Seven answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
+Eight answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
 
 | Idea | Why no AI could do it | Preview values |
 | --- | --- | --- |
@@ -11,6 +11,7 @@ Seven answers to one theme, each with its own page. The day's page opens one at 
 | [Made by Hand](made-by-hand/) | Nearly all true crochet is still worked by hand | Seed 5, frame 2,600 |
 | [No Fingerprints](no-fingerprints/) | An AI has no fingers, and has never touched anything | Seed 2, frame 300 |
 | [Keep Them Up](keep-them-up/) | It takes two hands that see, reach and correct themselves | Seed 6, frame 500 |
+| [Before It Melts](before-it-melts/) | It can’t enjoy anything, least of all an ice pop on a hot day | Seed 1, frame 0 |
 
 Every preview is 800 × 800 at pixel density 1, with the idea's own palette, the starting settings, no taps and version 1. The day's preview is a strip from each.
 
