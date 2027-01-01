@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const dist = join(root, 'dist');
-const notSketches = new Set(['pieces']); // published, but not listed as a sketch
+const notSketches = new Set(['pieces', 'test']); // published, but not listed as sketches
 const notPublished = new Set(['api', 'dist', 'node_modules', 'scripts']);
 
 const visible = (name) => !name.startsWith('.') && name !== 'node_modules';
@@ -15,7 +15,7 @@ const folders = (dir) =>
 
 function findSketches(dir) {
   if (existsSync(join(dir, 'index.html'))) return [readSketch(dir)];
-  return folders(dir).flatMap((name) => findSketches(join(dir, name)));
+  return folders(dir).filter((name) => !notSketches.has(name)).flatMap((name) => findSketches(join(dir, name)));
 }
 
 function readSketch(dir) {

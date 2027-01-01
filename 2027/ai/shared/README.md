@@ -12,7 +12,7 @@ Every sketch in `2027/ai` uses these files, so that the palettes, the grain and 
 
 ## Making a sketch
 
-Copy `index.html` from [day 26](../day-26-fast-and-slow/index.html) and change its title. In `sketch.js`:
+Copy `index.html` from [the test sketch](../test/index.html) and change its title. In `sketch.js`:
 
 ```js
 function setup() {

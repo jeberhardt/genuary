@@ -1,6 +1,6 @@
 # Right of Way
 
-Genuary 2027, day 26: "Fast and slow things share one space."
+A test of the daily process, made with the theme for Genuary 2027, day 26: "Fast and slow things share one space." It is published, but not listed in the gallery.
 
 Fast lines cross the window and part around slow discs, the way water parts around stones. Each line that brushes past a disc pushes it a little, so the traffic is what turns the slow things. Tap an empty place to drop another disc into the traffic, or tap a disc to spin it.
 
