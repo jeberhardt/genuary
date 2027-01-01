@@ -17,6 +17,29 @@ In practice:
 - Every choice the viewer can see should trace back to a rule or a recorded random value. Avoid made-up scores or labels that stand in for a rule.
 - Simple rules with results that are hard to predict are better than many special cases.
 
+## Six tests for generative art
+
+Check every future sketch against these six tests.
+
+1. **Rules:** can you state them in a sentence or two?
+2. **Autonomy:** does the system decide the picture, or only vary one that was drawn by hand?
+3. **Emergence:** does something appear that nobody specified?
+4. **Order and disorder:** is it neither plain repetition nor noise?
+5. **Range:** do ten runs give ten distinct pictures, all good?
+6. **Necessity:** if you removed the rule, would the piece fall apart?
+
+Claude put these tests together from several sources, so they shouldn't be credited to any one artist:
+
+- [Stephen Boyd](https://www.sspboyd.ca/about), on rules with parameters defined by the artist, and on handing control to a system.
+- [Philip Galanter's essay](https://www.mat.ucsb.edu/~g.legrady/academic/courses/21s255/r/galanter.pdf), on systems with "some degree of autonomy" and on mixing order and disorder.
+- [Tyler Hobbs on long-form generative art](https://www.tylerxhobbs.com/words/the-rise-of-long-form-generative-art), on judging the whole run of outputs rather than only the best one.
+
+In practice:
+
+- Use tests 1, 2 and 6 on the idea before writing code, and tests 3, 4 and 5 on the running sketch.
+- For the range test, look at ten different seeds side by side, without picking the best ones.
+- If a sketch fails a test, strengthen the rule or change the idea. If it still fails, say which test and why when presenting the sketch.
+
 ## The three rules
 
 Every sketch follows these rules.
