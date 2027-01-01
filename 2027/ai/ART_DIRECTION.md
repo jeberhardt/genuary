@@ -22,6 +22,15 @@ In practice:
 - Pin the p5.js version, because a different version could change the output.
 - Check the third rule before finishing: run the sketch twice with the same values and compare the same frame.
 
+## Across the month
+
+The 31 sketches share a thread, with varied results. The palettes, the grain and the control panel stay constant, and each day has a different idea and technique.
+
+In practice:
+
+- Look at the earlier sketches first, so that the new one doesn't repeat an idea or technique.
+- Reuse the same grain and control panel instead of making new ones each day.
+
 ## Overall look
 
 Lean toward geometric with texture: clear structure, softened by grain and hand-made imperfection.
@@ -69,7 +78,6 @@ Whatever fits the theme, leaning toward animated and interactive.
 
 ## Still open
 
-James has not decided these yet. Don't treat a choice made for one sketch as settling them.
+James has not decided this yet. Don't treat a choice made for one sketch as settling it.
 
-- **Across the month:** how the 31 sketches relate to each other.
 - **Shared palettes:** which palettes are in the shared set.
