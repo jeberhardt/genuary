@@ -23,3 +23,4 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | Test (1) | Fridge Door | Children’s drawings | Ornstein–Uhlenbeck process | Wax crayon on rough paper, drawn live | Pages at odd angles in loose rows, either side of a seam |
 | 1 | Trust Me | The prisoner's dilemma, carpets | Spatial game theory | Cells on a grid that copy their best neighbour | Mirrored mosaic of squares, edge to edge |
 | 1 | Too Close to Call | Marbled paper, fractal borders | Chaos, basins of attraction | Each point simulated, coarse to fine | Marbling that fills the frame around round islands |
+| 1 | Keep Off the Grass | Trodden paths, contour map | Active walker model, reinforcement | Walkers that wear the ground they follow | Network between gates, stripes to the edge |

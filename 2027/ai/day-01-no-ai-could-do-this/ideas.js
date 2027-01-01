@@ -17,5 +17,6 @@ window.DAY = {
     { folder: 'wait-for-it', title: 'Wait for It', about: 'A bell, and the gears that will ring it one day.' },
     { folder: 'trust-me', title: 'Trust Me', about: 'Neighbours decide whether to cooperate or cheat, by copying whoever did best.' },
     { folder: 'too-close-to-call', title: 'Too Close to Call', about: 'A pendulum swings over magnets. Two starts a hair apart can end in different places.' },
+    { folder: 'keep-off-the-grass', title: 'Keep Off the Grass', about: 'Nobody plans these paths. People wear them into the ground by walking where others have.' },
   ],
 };
