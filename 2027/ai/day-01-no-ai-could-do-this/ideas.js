@@ -15,5 +15,6 @@ window.DAY = {
     { folder: 'count-the-fingers', title: 'Count the Fingers', about: 'Hands are the thing AI pictures are famous for getting wrong. Some of these are wrong too.' },
     { folder: 'b-c-d-e-f-g-h-j', title: 'B C D E F G H J', about: 'Take the theme at its word: no A, and no I.' },
     { folder: 'wet-paint', title: 'Wet Paint', about: 'The sign says not to touch. An AI would do as it was told.' },
+    { folder: 'nothing-to-read', title: 'Nothing to Read', about: 'Handwriting that looks like a language and means nothing. An AI would tell you what it says.' },
   ],
 };
