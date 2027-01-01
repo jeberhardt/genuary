@@ -25,3 +25,4 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | 1 | Too Close to Call | Marbled paper, fractal borders | Chaos, basins of attraction | Each point simulated, coarse to fine | Marbling that fills the frame around round islands |
 | 1 | Keep Off the Grass | Trodden paths, contour map | Active walker model, reinforcement | Walkers that wear the ground they follow | Network between gates, stripes to the edge |
 | 1 | Feel the Note | Sand figures, Chladni plates | Standing waves, resonance | Grains that hop further where a plate moves more | One two-tone plate, whole, round or three-sided |
+| 1 | It Takes Years | Crackled glaze, Ge ware | Hierarchical subdivision, tension fields | Polygons split by cracks that steer to right angles | Patchwork of curved pieces, edge to edge |
