@@ -22,6 +22,16 @@ In practice:
 - Pin the p5.js version, because a different version could change the output.
 - Check the third rule before finishing: run the sketch twice with the same values and compare the same frame.
 
+## Mathematical concepts
+
+Sketches use mathematical concepts where possible.
+
+In practice:
+
+- Choose a concept that suits the day's theme and let it drive the piece, rather than adding it as decoration.
+- Name the concept in the rules shown to the viewer, and explain in plain language what it does in the piece.
+- Vary the concepts across the month.
+
 ## Across the month
 
 The 31 sketches share a thread, with varied results. The palettes, the grain and the control panel stay constant, and each day has a different idea and technique.
