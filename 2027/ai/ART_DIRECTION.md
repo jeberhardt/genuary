@@ -39,6 +39,20 @@ In practice:
 
 - Grain and imperfection are chance too, so draw them from the recorded seed like everything else.
 
+## Canvas and full screen
+
+- The canvas fills the whole browser window.
+- Pressing **F** on the keyboard makes the browser full screen.
+
+In practice:
+
+- The control panel, rules and values sit over the canvas, so they don't shrink it.
+- Pressing F again leaves full screen. Ignore F while the viewer is typing in a field.
+- Window sizes differ between viewers, so the canvas size and pixel density are recorded values. The same values at the same size must give the same piece.
+- When the window is resized or goes full screen, record the new size and redraw at that size with the same seed, settings and recorded interactions, returning to the same frame. The composition may shift to fit, which is expected because the size has changed.
+- Record pointer positions as fractions of the canvas, so that interactions still line up at a new size.
+- Save the size that was showing when the viewer saved. Open a saved piece by drawing it at that saved size and pixel density, then scale the finished image to fit the window without cropping or stretching. Fill any space around it with the palette's background colour. Resizing the window then changes only the scale, not the piece.
+
 ## What the viewer sees
 
 - **The rules** are documented somewhere the viewer can read them.
