@@ -1,6 +1,6 @@
 # Day 1: No AI could do this
 
-Nine answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
+Ten answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
 
 | Idea | Why no AI could do it | Preview values |
 | --- | --- | --- |
@@ -13,6 +13,7 @@ Nine answers to one theme, each with its own page. The day's page opens one at r
 | [Keep Them Up](keep-them-up/) | It takes two hands that see, reach and correct themselves | Seed 6, frame 500 |
 | [Before It Melts](before-it-melts/) | It can’t enjoy anything, least of all an ice pop on a hot day | Seed 1, frame 0 |
 | [Count the Fingers](count-the-fingers/) | Hands are what AI pictures are famous for getting wrong | Seed 4, frame 800 |
+| [B C D E F G H J](b-c-d-e-f-g-h-j/) | Take it as a spelling rule: no A, and no I | Seed 2, frame 100 |
 
 Every preview is 800 × 800 at pixel density 1, with the idea's own palette, the starting settings, no taps and version 1. The day's preview is a strip from each.
 
