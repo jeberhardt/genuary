@@ -1,0 +1,65 @@
+# Artistic direction: Genuary 2027
+
+James's direction for the p5.js sketches in `2027/ai`, one for each [Genuary theme](https://genuary.art/themes). Read this file before making a sketch. Edit it at any time, and later sketches will follow the new version.
+
+Each section states the direction first. Points under "In practice" are Claude's suggestions for carrying it out, and are open to change.
+
+## The three rules
+
+Every sketch follows these rules.
+
+1. **Rules.** The artist writes a clear, deterministic set of instructions or code.
+2. **Randomness (recorded).** Chance is introduced deliberately at chosen points in the system and tracked.
+3. **Repeatable with fidelity.** Running the exact same rules and recorded randomness will consistently reproduce the output.
+
+In practice:
+
+- Draw all chance from a recorded seed, using `randomSeed()` and `noiseSeed()`. Don't use `Math.random()` or any other unrecorded source.
+- Name each point where chance enters, and say what it decides.
+- Drive animation from the frame count, not the clock, so that a given frame is always the same.
+- Treat everything else that changes the output as a recorded value too: palette, control settings, canvas size and pixel density.
+- Viewer interaction is also an input. If it changes the piece, record it (what happened, and on which frame) so that it can be replayed.
+- Pin the p5.js version, because a different version could change the output.
+- Check the third rule before finishing: run the sketch twice with the same values and compare the same frame.
+
+## What the viewer sees
+
+- **The rules** are documented somewhere the viewer can read them.
+- **The values used to create the piece** are visible on each piece.
+
+In practice:
+
+- Write the rules in plain language, including where chance enters, and make them reachable from the piece itself.
+- Show the current values, such as the seed, palette and settings, and update them when they change. Together they should be enough to reproduce the piece.
+
+## Saving a piece
+
+The viewer can save a piece, and it is stored in Sanity.
+
+In practice:
+
+- Save the full set of recorded values along with the sketch's day and version, so that a saved piece can be reproduced.
+
+The details are not decided yet. See [Still open](#still-open).
+
+## Control panel and palettes
+
+- Every sketch has a control panel that lets the viewer select the palette.
+- The panel offers a shared set of palettes, the same in every sketch, plus one made for that day's theme.
+
+In practice:
+
+- Changing the palette recolours the piece without changing its seed.
+
+## Behaviour
+
+Whatever fits the theme, leaning toward animated and interactive.
+
+## Still open
+
+James has not decided these yet. Don't treat a choice made for one sketch as settling them.
+
+- **Across the month:** how the 31 sketches relate to each other.
+- **Overall look:** for example minimal or dense, clean or textured, and anything to avoid.
+- **Shared palettes:** which palettes are in the shared set.
+- **Saving to Sanity:** who can save, and which Sanity project is used. Never put a Sanity write token in sketch code, because viewers could read it.
