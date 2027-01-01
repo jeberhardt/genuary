@@ -26,6 +26,21 @@ In practice:
 
 Sketches use mathematical concepts where possible.
 
+These are examples of the right kind of concept, each with a theme it could drive. They are not a fixed list or an assignment, and other concepts are welcome.
+
+| Concept | What it does | Possible theme |
+| --- | --- | --- |
+| Poisson disk sampling | Random dots that never sit closer than a set distance, so they look natural but even | Pointillism |
+| Voronoi diagrams | Splits space by nearest point, which creates neighbourhood-like blocks | City map |
+| Reaction-diffusion | Two simulated chemicals spread and react, forming spots and stripes | Let nature finish it |
+| Hilbert curve | One unbroken path that visits every cell of a grid without crossing itself | Single line |
+| Prime numbers | Arranged in a spiral, primes line up along unexpected diagonals | A pattern with a secret |
+| Penrose tiling | Two shapes that cover an endless plane without the pattern ever repeating exactly | Infinite scroll |
+| Minimum spanning trees | The shortest set of direct links that connects every town | Road network |
+| Gyroid | An endlessly curving surface whose cross-sections shift as you move through it | A slice of 3D |
+| Wallpaper groups | The 17 possible symmetries of a repeating flat pattern | Airport carpets |
+| Fourier series | Spinning circles added together to draw almost any shape | Moving lines |
+
 In practice:
 
 - Choose a concept that suits the day's theme and let it drive the piece, rather than adding it as decoration.
