@@ -49,14 +49,50 @@ In practice:
 
 ## Design patterns from around the world
 
-Sketches also incorporate well-documented design patterns from around the world, where applicable.
+Sketches also incorporate well-documented design patterns from around the world, where applicable. Each sketch that uses one names the tradition it draws on and where it comes from, and avoids copying sacred or restricted designs.
+
+These are examples, not a fixed list, and other patterns are welcome.
+
+| Pattern | Origin | What it is | Possible link |
+| --- | --- | --- | --- |
+| Girih | Iran and Central Asia | Interlaced stars and polygons | Some late examples come close to Penrose tiling |
+| Zellij | Morocco | Hand-cut tile mosaics | Star symmetry |
+| Seigaiha | Japan | Overlapping arcs that form waves | Moving lines |
+| Kolam | Tamil Nadu, India | Looping lines drawn around a grid of dots, often in one stroke | Single line |
+| Kente | Ghana | Narrow woven strips joined into shifting colour blocks | Often compared to the rhythms of West African music |
+| Kuba cloth | DR Congo | Geometric textiles whose patterns break and change direction partway through | Broken symmetry |
+| Celtic knotwork | Ireland and Britain | Over-and-under weaving | Knot theory |
+| Ice-ray lattice | China | Window frames that look like cracked ice | Splitting shapes again and again |
+| Batik parang | Java, Indonesia | Diagonal bands of repeating, interlocking curves | Repeating bands |
+| Tocapu | Inca, Andes | Grids of small geometric squares whose meaning is still debated | A pattern with a secret |
 
 In practice:
 
 - Use a pattern when it suits the day's theme or its mathematical concept. Not every sketch needs one.
-- Check how the pattern is built against a reliable source, and follow its real construction rather than an approximation of its look.
-- Name the pattern, where it comes from and the source in the rules shown to the viewer.
-- Be careful with patterns that have sacred or restricted meanings, and choose another if in doubt.
+- Check how the pattern is built against a reliable source, and follow its real construction rather than an approximation of its look. Link the source in the rules shown to the viewer.
+- Check for restrictions even on the examples above. Some parang designs, for instance, were once reserved for Javanese royalty. If in doubt, make an original design that follows the construction, or choose another pattern.
+
+## Music theory
+
+Sketches can draw on music theory where it suits the theme, even though no music is played. Name the musical idea in the sketch's rules.
+
+These are examples, not a fixed list.
+
+| Musical idea | How it can be seen |
+| --- | --- |
+| Harmony as ratio | An octave is 2:1 and a fifth is 3:2. Two motions in those ratios trace clean loops, and dissonant ratios make tangled ones |
+| Polyrhythm as motion | 3 against 4 becomes shapes that drift apart and meet again on a shared beat |
+| Euclidean rhythms as spacing | Spreading 5 beats evenly over 8 steps gives a rhythm found in music worldwide, and also works for placing dots, tiles or gaps |
+| Circle of fifths as colour | Neighbouring keys get related colours, and a key change shifts the whole piece |
+| Counterpoint as layers | One shape's path returns delayed, flipped or stretched, like the voices in a fugue |
+| Tension and release as pacing | A piece builds toward instability, then resolves, as a cadence does |
+| Musical form as structure | ABA, rondo, or theme and variations decides how an animation unfolds |
+
+In practice:
+
+- Count beats in frames, so that rhythm stays repeatable.
+- When keys are mapped to colour, take the colours from the selected palette, so that the palette selector still works.
+- A sketch doesn't need to use a mathematical concept, a world pattern and a musical idea all at once. Combine them only when they strengthen each other.
 
 ## Across the month
 
