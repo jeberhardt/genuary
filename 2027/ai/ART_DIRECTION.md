@@ -22,6 +22,14 @@ In practice:
 - Pin the p5.js version, because a different version could change the output.
 - Check the third rule before finishing: run the sketch twice with the same values and compare the same frame.
 
+## Overall look
+
+Lean toward geometric with texture: clear structure, softened by grain and hand-made imperfection.
+
+In practice:
+
+- Grain and imperfection are chance too, so draw them from the recorded seed like everything else.
+
 ## What the viewer sees
 
 - **The rules** are documented somewhere the viewer can read them.
@@ -64,5 +72,4 @@ Whatever fits the theme, leaning toward animated and interactive.
 James has not decided these yet. Don't treat a choice made for one sketch as settling them.
 
 - **Across the month:** how the 31 sketches relate to each other.
-- **Overall look:** for example minimal or dense, clean or textured, and anything to avoid.
 - **Shared palettes:** which palettes are in the shared set.
