@@ -16,3 +16,4 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | 1 | Before It Melts | Ice pops | Heat equation with melting (a Stefan problem) | Heat on a small grid, outlined with marching squares | A row of large objects on a counter under a sun |
 | 1 | Count the Fingers | Counting on your fingers | Gray code | Jointed figures built from simple shapes | A crowd of raised arms, overlapping from the bottom edge |
 | 1 | B C D E F G H J | Letterpress type, lipograms | Treemap of letter frequencies | Letters as strokes, stretched to fit their pieces | Window cut edge to edge into blocks, with two holes |
+| 1 | Wet Paint | Supergraphics, fingers in wet paint | Thin-film flow, where speed goes with thickness squared | Smudging a lit height map | Broad curved bands across the whole wall, with a sign taped on |
