@@ -61,23 +61,28 @@ In practice:
 
 ## Hosting
 
-The sketches are published as a Vercel project.
+The sketches are published as a Vercel project at https://genuary.eberhardt.ca.
 
 ## Control panel and palettes
 
 - Every sketch has a control panel that lets the viewer select the palette.
 - The panel offers a shared set of palettes, the same in every sketch, plus one made for that day's theme.
 
+The shared palettes, in order:
+
+| Palette | Colours |
+| --- | --- |
+| Riso | `#F4EFE3` `#FF5A4F` `#FFC629` `#1F6FD6` `#1E1F2B` |
+| Clay | `#EFE2D0` `#D9A066` `#B5533C` `#7A8B6F` `#3B2A26` |
+| Tide | `#E6EFEC` `#8CC5BE` `#2F7F86` `#F08A6B` `#12324A` |
+| Night Market | `#15122B` `#5B3FA8` `#E8478B` `#FFB347` `#5FE0C8` |
+| Ink | `#F7F5F0` `#C9C5BC` `#77746D` `#D6372B` `#171615` |
+
 In practice:
 
+- Use these exact colours, and give the daily palette five colours too, so that any palette works in any sketch.
 - Changing the palette recolours the piece without changing its seed.
 
 ## Behaviour
 
 Whatever fits the theme, leaning toward animated and interactive.
-
-## Still open
-
-James has not decided this yet. Don't treat a choice made for one sketch as settling it.
-
-- **Shared palettes:** which palettes are in the shared set.
