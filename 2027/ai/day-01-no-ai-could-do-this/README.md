@@ -1,6 +1,6 @@
 # Day 1: No AI could do this
 
-Twelve answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
+Thirteen answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
 
 | Idea | Why no AI could do it | Preview values |
 | --- | --- | --- |
@@ -16,6 +16,7 @@ Twelve answers to one theme, each with its own page. The day's page opens one at
 | [B C D E F G H J](b-c-d-e-f-g-h-j/) | Take it as a spelling rule: no A, and no I | Seed 2, frame 100 |
 | [Wet Paint](wet-paint/) | It would do as the sign says | Seed 3, frame 2,000 |
 | [Nothing to Read](nothing-to-read/) | There is no meaning in it to find | Seed 1, frame 700 |
+| [Not a Robot](not-a-robot/) | The questions have no right answer, only how it feels to you | Seed 2, frame 500 |
 
 Every preview is 800 × 800 at pixel density 1, with the idea's own palette, the starting settings, no taps and version 1. The day's preview is a strip from each.
 
