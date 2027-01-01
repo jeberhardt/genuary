@@ -92,7 +92,33 @@ In practice:
 
 - Count beats in frames, so that rhythm stays repeatable.
 - When keys are mapped to colour, take the colours from the selected palette, so that the palette selector still works.
-- A sketch doesn't need to use a mathematical concept, a world pattern and a musical idea all at once. Combine them only when they strengthen each other.
+- A sketch doesn't need to draw on every source in this file at once. Combine them only when they strengthen each other.
+
+## Other sources of pattern
+
+Sketches can also draw on patterns from other fields. These are examples, not a fixed list.
+
+| Field | Examples |
+| --- | --- |
+| Physics | Chladni figures (sand patterns on a vibrating plate), wave interference and moiré, magnetic field lines, pendulum waves |
+| Nature | Sunflower spirals, starling flocks, branching rivers and lightning, cracked mud |
+| Sports | Passing networks in soccer, basketball shot charts, curling stone paths, climbing routes, juggling patterns (which have their own number notation) |
+| Photography | Long-exposure light trails, multiple exposure, Muybridge-style motion sequences, bokeh, halftone dots |
+| Design | Swiss grids, Bauhaus shapes, Op Art, isometric drawing, Truchet tiles |
+| Dance and movement | Labanotation (a written score for dance), crowd flow, ballroom step diagrams |
+| Maps and sky | Contour lines, star trails, planetary orbits, tide charts |
+| Textiles and craft | Weaving drafts, knitting charts, origami crease patterns |
+| Games and computing | Knight's tours in chess, mazes, cellular automata like the Game of Life |
+| Language and signals | Morse code, Braille, barcodes, sound spectrograms |
+
+## Room for discovery
+
+When making each sketch, leave room to find an interesting new pattern or idea that isn't on any list in this file.
+
+In practice:
+
+- Before settling on an idea, look for at least one that isn't listed here, and use it if it suits the theme better.
+- Say where the idea came from in the rules shown to the viewer.
 
 ## Across the month
 
