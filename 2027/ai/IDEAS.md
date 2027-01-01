@@ -14,3 +14,4 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | 1 | No Fingerprints | Fingerprints | Zero-pole orientation fields | Repeated directional filtering on a small grid | Large overprinted ovals, scattered |
 | 1 | Keep Them Up | Juggling, siteswap notation | Permutation test for juggling patterns | Ballistic paths collected as a long exposure | Tall nested arches rising from two points |
 | 1 | Before It Melts | Ice pops | Heat equation with melting (a Stefan problem) | Heat on a small grid, outlined with marching squares | A row of large objects on a counter under a sun |
+| 1 | Count the Fingers | Counting on your fingers | Gray code | Jointed figures built from simple shapes | A crowd of raised arms, overlapping from the bottom edge |
