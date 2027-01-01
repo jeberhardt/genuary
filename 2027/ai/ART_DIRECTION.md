@@ -39,10 +39,14 @@ The viewer can save a piece, and it is stored in Sanity. Anyone can save, withou
 In practice:
 
 - Save the full set of recorded values, including the palette, along with the sketch's day and version, so that a saved piece can be reproduced.
-- Send saves through a small server function that holds the Sanity write token. Never put the token in sketch code, because viewers could read it.
+- Send saves through a small server function on Vercel that holds the Sanity write token. Never put the token in sketch code, because viewers could read it.
 - Expect some spam, because saving is open to everyone. Have the server function check and limit what it accepts.
 
-The Sanity project and the hosting are not decided yet. See [Still open](#still-open).
+The Sanity project is not decided yet. See [Still open](#still-open).
+
+## Hosting
+
+The sketches are published as a Vercel project.
 
 ## Control panel and palettes
 
@@ -65,4 +69,3 @@ James has not decided these yet. Don't treat a choice made for one sketch as set
 - **Overall look:** for example minimal or dense, clean or textured, and anything to avoid.
 - **Shared palettes:** which palettes are in the shared set.
 - **Sanity project:** which one stores the saved pieces.
-- **Hosting:** where the sketches are published.
