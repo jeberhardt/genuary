@@ -41,10 +41,10 @@
     return node;
   }
 
-  // "2027/ai/day-01-short-theme" -> "Day 1, short theme"
+  // "2027/ai/day-01-short-theme/one-idea" -> "Day 1, short theme: one idea"
   function sketchName(path) {
     const [, day, theme] = path.match(/day-(\d+)-?(.*)$/);
-    return `Day ${Number(day)}${theme ? `, ${theme.replaceAll('-', ' ')}` : ''}`;
+    return `Day ${Number(day)}${theme ? `, ${theme.replaceAll('-', ' ').replace('/', ': ')}` : ''}`;
   }
 
   function card(piece) {

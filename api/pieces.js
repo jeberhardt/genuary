@@ -17,7 +17,8 @@ const PAGE_SIZE = 60;
 // Limits for everyone together. No visitor details are stored, so there is no limit per person.
 const LIMITS = [{ minutes: 10, saves: 40 }, { minutes: 24 * 60, saves: 400 }];
 
-const SKETCH = /^\d{4}\/ai\/day-\d{2}(-[a-z0-9]+)*$/;
+// A day's folder, or one idea's folder inside it.
+const SKETCH = /^\d{4}\/ai\/day-\d{2}(-[a-z0-9]+)*(\/[a-z0-9]+(-[a-z0-9]+)*)?$/;
 const VERSION = /^[\w.-]{1,20}$/;
 const ID = /^piece-[0-9a-f]{32}$/;
 const COLOR = /^#[0-9a-f]{6}([0-9a-f]{2})?$/i;

@@ -1,0 +1,13 @@
+# Ideas so far
+
+Every idea made for Genuary 2027. Check a new one against this list before starting it: it should differ from all of these in pattern source, technique and composition. Add a row for each idea when it is made.
+
+| Day | Idea | Pattern source | Mathematics | Technique | Composition |
+| --- | --- | --- | --- | --- | --- |
+| Test (26) | Right of Way | Traffic, and water around stones | Flow past a cylinder | Particles with trails, and discs they push | Horizontal lines parting around scattered discs |
+| Test (15) | Cloudbinding | Central Asian ikat | Odd-even transposition sort | Pixel sorting along threads | Mirrored motifs in vertical panels, edge to edge |
+| 1 | Nobody Drew That | Kanizsa's illusory shapes | Pick's theorem, convex polygons on a grid | Clipping: shapes shown only by what is missing | Even grid of flat discs with large empty shapes |
+| 1 | Will It Stop? | Printed histories of Turing machines | The halting problem, Brent's cycle finding | Running random programs and printing every step | Horizontal strips of uneven height and length |
+| 1 | A Ring for Every Beat | Tree rings | Heart rate variability | Closed outlines that each grow from the last, timed by taps | One cropped mass of nested rings |
+| 1 | Stand Up | Stadium waves | Excitable medium | Crowd simulation drawn with small figures | Fan of seats around a pitch, edge to edge |
+| 1 | Made by Hand | Crochet | Hyperbolic plane | Cloth simulation in 3D, built one stitch at a time | One ruffled object turning on a dark ground |

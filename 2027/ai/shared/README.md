@@ -5,6 +5,7 @@ Every sketch in `2027/ai` uses these files, so that the palettes, the grain and 
 | File | What it does |
 | --- | --- |
 | `piece.js`, `piece.css` | Runs the sketch under the three rules, fills the window, and adds the control panel |
+| `day.js`, `day.css` | The page for a day with several ideas |
 | `palettes.js` | The five shared palettes |
 | `grain.js` | The grain |
 | `save-piece.js` | The save control |
@@ -55,6 +56,25 @@ grain = Grain.tile(palette.colors[4], 0.3, 0.16);
 Grain.cover(grain);
 ```
 
+## A day with several ideas
+
+Put each idea in a folder inside the day's folder, and check it against [the ideas so far](../IDEAS.md) first. [Day 1](../day-01-no-ai-could-do-this/) is an example to copy.
+
+```
+day-01-short-theme/
+  index.html      the day's page, the same every day apart from its title
+  ideas.js        the list of ideas
+  preview.png     the picture in the gallery, which shows one entry for the day
+  some-idea/      index.html, sketch.js and preview.png
+```
+
+- **The day's page** draws a seed and opens idea number `seed % how many there are`, counting from 0. The address of the piece carries both numbers, such as `some-idea/?seed=4711&of=5`, and the piece shows them in its values. So the pick is recorded, and the link always opens that idea with that seed.
+- **`?all`** on the day's page lists every idea. Each piece links to it.
+- **`ideas.js`** works with any number of ideas. Add new ones at the end.
+- **Each idea's `index.html`** loads `../ideas.js` before `piece.js`, and its other files from `../../shared/`.
+
+`Piece` keeps the seed in the address of every sketch. Palette, settings, window size and taps aren't in the address. Saving a piece records those.
+
 ## Save control
 
 `save-piece.js` adds a "Save piece" button, a link to the saved pieces, and replay of a saved piece from its link. `Piece` connects it to the control panel on any page that loads it before `sketch.js`:
@@ -98,7 +118,7 @@ function setup() {
 - **`applyValues`** receives the values of a saved piece. Restart from frame 0 with exactly those values. Anyone can save, so don't put saved text into the page as HTML, and limit any number that could make the sketch run slowly, such as a count.
 - **`version`** is the version of the sketch's rules. Change it whenever a code change makes the same values draw something different. The viewer is told when a piece came from another version. The Git commit is saved too, so the original code can be found.
 
-The sketch's folder must be named like `2027/ai/day-01-short-theme`, in lowercase.
+The sketch's folder must be named like `2027/ai/day-01-short-theme` or `2027/ai/day-01-short-theme/some-idea`, in lowercase.
 
 ## Where pieces go
 

@@ -4,9 +4,10 @@ body { display: grid; place-items: center; }
 main { display: contents; }
 canvas { display: block; touch-action: none; }
 
-.piece-open, .piece-panel { position: fixed; box-sizing: border-box; background: var(--piece-paper); color: var(--piece-ink); font: 1rem/1.45 system-ui, sans-serif; }
-.piece-open[hidden], .piece-panel[hidden] { display: none; }
+.piece-open, .piece-ideas, .piece-panel { position: fixed; box-sizing: border-box; background: var(--piece-paper); color: var(--piece-ink); font: 1rem/1.45 system-ui, sans-serif; }
+.piece-open[hidden], .piece-ideas[hidden], .piece-panel[hidden] { display: none; }
 .piece-open { left: max(.75rem, env(safe-area-inset-left)); bottom: max(.75rem, env(safe-area-inset-bottom)); display: grid; padding: .5rem .75rem; text-align: left; border: 1px solid; border-radius: 0; cursor: pointer; }
+.piece-ideas { right: max(.75rem, env(safe-area-inset-right)); bottom: max(.75rem, env(safe-area-inset-bottom)); padding: .65rem .75rem; border: 1px solid; font-weight: 700; text-underline-offset: .2em; }
 .piece-caption { font-size: .875rem; font-variant-numeric: tabular-nums; }
 .piece-more { font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
 
@@ -21,6 +22,8 @@ canvas { display: block; touch-action: none; }
 .piece-panel button:hover { background: var(--piece-ink); color: var(--piece-paper); }
 .piece-panel a { color: inherit; }
 .piece-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.piece-links { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+.piece-links a { padding: .6rem 0; }
 .piece-panel fieldset { margin: 1.25rem 0; padding: 0; border: 0; }
 .piece-panel legend { padding: 0; font-weight: 700; }
 .piece-palette { display: flex; align-items: center; gap: .6rem; min-height: 2.5rem; cursor: pointer; }
@@ -33,7 +36,7 @@ canvas { display: block; touch-action: none; }
 .piece-panel dl { margin: 0; }
 .piece-panel dt { font-weight: 700; }
 .piece-panel dd { margin: 0 0 .5rem; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
-.piece-open:focus-visible, .piece-panel :focus-visible { outline: 3px solid var(--piece-ink); outline-offset: 2px; }
+.piece-open:focus-visible, .piece-ideas:focus-visible, .piece-panel :focus-visible { outline: 3px solid var(--piece-ink); outline-offset: 2px; }
 
 @media (max-width: 40rem) {
   /* A sheet on phones, so the piece stays in view while its palette changes. */
