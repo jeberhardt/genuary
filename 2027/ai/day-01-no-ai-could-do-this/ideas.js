@@ -10,5 +10,6 @@ window.DAY = {
     { folder: 'stand-up', title: 'Stand Up', about: 'A stadium wave needs bodies in seats. Tap the crowd to start one.' },
     { folder: 'made-by-hand', title: 'Made by Hand', about: 'Crochet that ruffles by itself. Nearly all real crochet is still worked by hand.' },
     { folder: 'no-fingerprints', title: 'No Fingerprints', about: 'An AI has never touched anything. Each tap leaves a print.' },
+    { folder: 'keep-them-up', title: 'Keep Them Up', about: 'Juggling takes two hands. No two throws are the same, and the picture is what they leave behind.' },
   ],
 };
