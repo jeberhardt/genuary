@@ -32,6 +32,7 @@ function setup() {
     day: 1,
     title: 'Stand Up',
     theme: 'No AI could do this.',
+    meaning: 'A stadium wave needs thousands of bodies in seats, each deciding to get up because the people beside them did. An AI has no seat, no neighbours and nothing to stand up with. It can only draw the crowd.',
     hint: 'Tap the crowd to get a group on its feet. If enough people see it, a wave starts.',
     palette: { name: 'Home Game', colors: ['#9CCB86', '#E5383B', '#FFC93C', '#FBF4E4', '#1F2A5A'] },
     settings: [

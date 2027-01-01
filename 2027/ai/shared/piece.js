@@ -182,6 +182,8 @@ window.Piece = (() => {
     const button = (text, onclick) => el('button', { type: 'button', textContent: text, onclick });
 
     const caption = el('span', { className: 'piece-caption' });
+    const fits = () => (sketch.meaning
+      ? [el('h2', { textContent: 'How it fits the theme' }), el('p', { textContent: sketch.meaning })] : []);
     const open = el('button', { type: 'button', className: 'piece-open' }, caption, el('span', { className: 'piece-more', textContent: 'Controls and rules' }));
     const panel = el('section', { className: 'piece-panel', hidden: true });
     panel.setAttribute('aria-label', 'Controls and rules');
@@ -189,6 +191,7 @@ window.Piece = (() => {
       panel.hidden = !on;
       open.hidden = on;
       if (corner) corner.hidden = on;
+      intro?.remove();
       (on ? close : open).focus({ preventScroll: true });
     };
     const close = button('Close', () => show(false));
@@ -244,6 +247,7 @@ window.Piece = (() => {
     panel.append(
       el('header', {}, el('div', {}, el('h1', { textContent: sketch.title }),
         el('p', { textContent: `Day ${sketch.day}. ${sketch.theme}` })), close),
+      ...fits(),
       el('p', { textContent: sketch.hint }),
       actions,
       ...links,
@@ -259,6 +263,28 @@ window.Piece = (() => {
       record,
     );
     document.body.append(open, panel);
+
+    // What the piece has to do with the theme, shown over it at first. Closing it, or tapping the piece, puts it away.
+    const intro = sketch.meaning ? el('section', { className: 'piece-intro' }) : null;
+    if (intro) {
+      const putAway = () => {
+        intro.remove();
+        open.hidden = false;
+        if (corner) corner.hidden = false;
+      };
+      intro.setAttribute('aria-label', 'About this piece');
+      intro.append(
+        el('h1', { textContent: sketch.title }),
+        el('p', { className: 'piece-theme', textContent: `Day ${sketch.day}. ${sketch.theme}` }),
+        el('p', { textContent: sketch.meaning }),
+        el('p', { textContent: sketch.hint }),
+        button('See the piece', () => { putAway(); open.focus({ preventScroll: true }); }),
+      );
+      open.hidden = true;
+      if (corner) corner.hidden = true;
+      canvas.addEventListener('pointerdown', () => { if (intro.isConnected) putAway(); });
+      document.body.append(intro);
+    }
 
     const time = () => `${values.frame} of ${sketch.length}`;
     let frameCell;

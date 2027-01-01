@@ -22,6 +22,7 @@ function setup() {
     day: 1,
     title: 'Title',
     theme: 'The theme, word for word.',
+    meaning: 'How the piece answers the theme, in two or three plain sentences.',
     hint: 'What the viewer can do.',
     palette: { name: 'Name', colors: ['#…', '#…', '#…', '#…', '#…'] }, // background first, strongest contrast last
     settings: [{ name: 'count', label: 'Lines', min: 10, max: 200, step: 10, value: 80 }],
@@ -37,6 +38,7 @@ function draw() {
 }
 ```
 
+- **`meaning`** is shown over the piece when it opens, and stays in the control panel. Every sketch needs one.
 - **`build(values)`** sets everything up for frame 0, from `values` alone. It runs again after any change, so it must reset all of the sketch's state.
 - **`step(values)`** moves the piece on by one frame. Leave it out if the piece doesn't move.
 - **`tap(x, y, number)`** responds to a tap or click, in canvas pixels. Taps are recorded and replayed for you.

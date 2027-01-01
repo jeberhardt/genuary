@@ -24,6 +24,7 @@ function setup() {
     day: 1,
     title: 'Nobody Drew That',
     theme: 'No AI could do this.',
+    meaning: 'The large shapes aren’t on the screen. The code only leaves gaps in some discs, and your eyes fill in the rest. An AI can leave the gaps, but only a person looking can see the shapes appear.',
     hint: 'Tap a disc to pull the corner of an invisible shape onto it.',
     palette: { name: 'Blind Spot', colors: ['#EBC7BD', '#D92B4B', '#F6A21E', '#17706E', '#2B1740'] },
     settings: [
