@@ -1,1 +1,17 @@
 # genuary
+
+Sketches for [Genuary](https://genuary.art/), published at [genuary.eberhardt.ca](https://genuary.eberhardt.ca/) as a static site on Vercel.
+
+## Adding a sketch
+
+Put it in its own folder with an `index.html`. For 2027, that is `2027/ai/day-01-short-theme/`. The next deployment adds it to the gallery page, with nothing to register.
+
+- The gallery uses the page's `<title>` as the sketch's name.
+- Add a `preview.png` to give it a thumbnail.
+- Files shared between sketches can live in any folder beside them, such as `2027/ai/shared/`.
+
+The top-level `scripts/` and `api/` folders are not published as pages.
+
+## Building locally
+
+`npm run build` writes the site to `dist/`. It needs Node 20 or later and has no dependencies.
