@@ -1,13 +1,71 @@
-# Save control
+# Shared code
 
-`save-piece.js` adds a "Save piece" button, a link to the saved pieces, and replay of a saved piece from its link. Every sketch uses it.
+Every sketch in `2027/ai` uses these files, so that the palettes, the grain and the control panel stay the same all month.
 
-Load it before the sketch, then call it once at the end of `setup()`:
+| File | What it does |
+| --- | --- |
+| `piece.js`, `piece.css` | Runs the sketch under the three rules, fills the window, and adds the control panel |
+| `palettes.js` | The five shared palettes |
+| `grain.js` | The grain |
+| `save-piece.js` | The save control |
+| `vendor/` | p5.js 1.11.13, kept here so that the version never changes |
+
+## Making a sketch
+
+Copy `index.html` from [day 26](../day-26-fast-and-slow/index.html) and change its title. In `sketch.js`:
+
+```js
+function setup() {
+  Piece.setup({
+    version: '1', // change it whenever the same values would draw something different
+    day: 1,
+    title: 'Title',
+    theme: 'The theme, word for word.',
+    hint: 'What the viewer can do.',
+    palette: { name: 'Name', colors: ['#…', '#…', '#…', '#…', '#…'] }, // background first, strongest contrast last
+    settings: [{ name: 'count', label: 'Lines', min: 10, max: 200, step: 10, value: 80 }],
+    rules: ['Each rule, in plain language.'],
+    chances: ['Each place where chance enters, and what it decides.'],
+    length: 36000, // the last frame
+    build, step, tap, render,
+  });
+}
+
+function draw() {
+  Piece.draw();
+}
+```
+
+- **`build(values)`** sets everything up for frame 0, from `values` alone. It runs again after any change, so it must reset all of the sketch's state.
+- **`step(values)`** moves the piece on by one frame. Leave it out if the piece doesn't move.
+- **`tap(x, y, number)`** responds to a tap or click, in canvas pixels. Taps are recorded and replayed for you.
+- **`render(values)`** draws the current frame. It must not change any state or use chance, because frames are skipped during a replay. If a piece builds up marks over time, draw them in `step` onto a `createGraphics()` layer and show that layer here.
+- **`Piece.chance('name')`** starts the recorded chance for one decision. Call it before using `random()` or `noise()`, with a different name for each decision.
+
+Resizing the window, changing a setting and opening a saved piece all replay from frame 0, so keep `step` light enough to run `length` times in a few seconds, or make `length` shorter.
+
+To check that a piece repeats, run `const v = Piece.values()` in the browser console, reload, and call `Piece.apply(…)` with the same values. The canvas should match exactly.
+
+For grain, make a tile in `build` and cover the canvas in `render`:
+
+```js
+Piece.chance('grain');
+grain = Grain.tile(palette.colors[4], 0.3, 0.16);
+// in render():
+Grain.cover(grain);
+```
+
+## Save control
+
+`save-piece.js` adds a "Save piece" button, a link to the saved pieces, and replay of a saved piece from its link. `Piece` connects it to the control panel on any page that loads it before `sketch.js`:
 
 ```html
 <script src="../shared/save-piece.js"></script>
-<script src="sketch.js"></script>
 ```
+
+**Saving isn't switched on yet**, because the server has no write token. Leave this line out until it is.
+
+A sketch that doesn't use `Piece` can call it directly, once at the end of `setup()`:
 
 ```js
 let values = {
