@@ -34,13 +34,15 @@ In practice:
 
 ## Saving a piece
 
-The viewer can save a piece, and it is stored in Sanity.
+The viewer can save a piece, and it is stored in Sanity. Anyone can save, without an account, and saved pieces are public right away.
 
 In practice:
 
-- Save the full set of recorded values along with the sketch's day and version, so that a saved piece can be reproduced.
+- Save the full set of recorded values, including the palette, along with the sketch's day and version, so that a saved piece can be reproduced.
+- Send saves through a small server function that holds the Sanity write token. Never put the token in sketch code, because viewers could read it.
+- Expect some spam, because saving is open to everyone. Have the server function check and limit what it accepts.
 
-The details are not decided yet. See [Still open](#still-open).
+The Sanity project and the hosting are not decided yet. See [Still open](#still-open).
 
 ## Control panel and palettes
 
@@ -62,4 +64,5 @@ James has not decided these yet. Don't treat a choice made for one sketch as set
 - **Across the month:** how the 31 sketches relate to each other.
 - **Overall look:** for example minimal or dense, clean or textured, and anything to avoid.
 - **Shared palettes:** which palettes are in the shared set.
-- **Saving to Sanity:** who can save, and which Sanity project is used. Never put a Sanity write token in sketch code, because viewers could read it.
+- **Sanity project:** which one stores the saved pieces.
+- **Hosting:** where the sketches are published.
