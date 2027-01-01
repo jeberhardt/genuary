@@ -5,6 +5,13 @@
   "buildCommand": "node scripts/build.mjs",
   "outputDirectory": "dist",
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/2027/ai/day-01-no-ai-could-do-this/:idea(before-it-melts|count-the-fingers|not-a-robot|fridge-door)/",
+      "destination": "/2027/ai/test/:idea/",
+      "permanent": false
+    }
+  ],
   "functions": {
     "api/pieces.js": {
       "includeFiles": "2027/ai/**/index.html"

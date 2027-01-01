@@ -13,11 +13,11 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | 1 | Made by Hand | Crochet | Hyperbolic plane | Cloth simulation in 3D, built one stitch at a time | One ruffled object turning on a dark ground |
 | 1 | No Fingerprints | Fingerprints | Zero-pole orientation fields | Repeated directional filtering on a small grid | Large overprinted ovals, scattered |
 | 1 | Keep Them Up | Juggling, siteswap notation | Permutation test for juggling patterns | Ballistic paths collected as a long exposure | Tall nested arches rising from two points |
-| 1 | Before It Melts | Ice pops | Heat equation with melting (a Stefan problem) | Heat on a small grid, outlined with marching squares | A row of large objects on a counter under a sun |
-| 1 | Count the Fingers | Counting on your fingers | Gray code | Jointed figures built from simple shapes | A crowd of raised arms, overlapping from the bottom edge |
+| Test (1) | Before It Melts | Ice pops | Heat equation with melting (a Stefan problem) | Heat on a small grid, outlined with marching squares | A row of large objects on a counter under a sun |
+| Test (1) | Count the Fingers | Counting on your fingers | Gray code | Jointed figures built from simple shapes | A crowd of raised arms, overlapping from the bottom edge |
 | 1 | B C D E F G H J | Letterpress type, lipograms | Treemap of letter frequencies | Letters as strokes, stretched to fit their pieces | Window cut edge to edge into blocks, with two holes |
 | 1 | Wet Paint | Supergraphics, fingers in wet paint | Thin-film flow, where speed goes with thickness squared | Smudging a lit height map | Broad curved bands across the whole wall, with a sign taped on |
 | 1 | Nothing to Read | Asemic writing | Zipf's law | Splines drawn with a broad-nib pen, written live | Ruled page of handwriting, read left to right |
-| 1 | Not a Robot | CAPTCHA tests | Cosine similarity | Things built from simple pieces, sorted by comparing numbers | A heading and a button over a grid of small pictures |
+| Test (1) | Not a Robot | CAPTCHA tests | Cosine similarity | Things built from simple pieces, sorted by comparing numbers | A heading and a button over a grid of small pictures |
 | 1 | Wait for It | Gear trains, Arthur Ganson’s Machine with Concrete | Exponential growth of gear ratios | Meshing gears placed by trial and backtracking | One chain winding round the edges and in to the middle |
-| 1 | Fridge Door | Children’s drawings | Ornstein–Uhlenbeck process | Wax crayon on rough paper, drawn live | Pages at odd angles in loose rows, either side of a seam |
+| Test (1) | Fridge Door | Children’s drawings | Ornstein–Uhlenbeck process | Wax crayon on rough paper, drawn live | Pages at odd angles in loose rows, either side of a seam |
