@@ -12,3 +12,4 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | 1 | Stand Up | Stadium waves | Excitable medium | Crowd simulation drawn with small figures | Fan of seats around a pitch, edge to edge |
 | 1 | Made by Hand | Crochet | Hyperbolic plane | Cloth simulation in 3D, built one stitch at a time | One ruffled object turning on a dark ground |
 | 1 | No Fingerprints | Fingerprints | Zero-pole orientation fields | Repeated directional filtering on a small grid | Large overprinted ovals, scattered |
+| 1 | Keep Them Up | Juggling, siteswap notation | Permutation test for juggling patterns | Ballistic paths collected as a long exposure | Tall nested arches rising from two points |
