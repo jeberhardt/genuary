@@ -13,5 +13,6 @@ window.DAY = {
     { folder: 'keep-them-up', title: 'Keep Them Up', about: 'Juggling takes two hands. No two throws are the same, and the picture is what they leave behind.' },
     { folder: 'before-it-melts', title: 'Before It Melts', about: 'Ice pops in the sun. An AI can work out how they melt, and never gets to taste one.' },
     { folder: 'count-the-fingers', title: 'Count the Fingers', about: 'Hands are the thing AI pictures are famous for getting wrong. Some of these are wrong too.' },
+    { folder: 'b-c-d-e-f-g-h-j', title: 'B C D E F G H J', about: 'Take the theme at its word: no A, and no I.' },
   ],
 };
