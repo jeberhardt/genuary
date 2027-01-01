@@ -4,6 +4,19 @@ James's direction for the p5.js sketches in `2027/ai`, one for each [Genuary the
 
 Each section states the direction first. Points under "In practice" are Claude's suggestions for carrying it out, and are open to change.
 
+## Start with a rule
+
+Every sketch starts with a rule, or a set of rules, that determines the design. The sketches should be truly generative art: the rules create the visuals, rather than varying a scene that was drawn by hand. This applies to sketches made after the first 15 for day 1, which stay as they are.
+
+"Nobody Drew That" is the example to follow, because a clear set of rules creates its visuals. "Feels like Tuesday" is the example to avoid, because no clear rule decides which images it uses.
+
+In practice:
+
+- Write the rules in a few plain sentences before writing any code or choosing how the piece will look.
+- Ask what makes the picture. If it is mostly shapes placed or drawn by hand, with chance only changing their colour, size or order, drop the idea or find a stronger rule.
+- Every choice the viewer can see should trace back to a rule or a recorded random value. Avoid made-up scores or labels that stand in for a rule.
+- Simple rules with results that are hard to predict are better than many special cases.
+
 ## The three rules
 
 Every sketch follows these rules.
