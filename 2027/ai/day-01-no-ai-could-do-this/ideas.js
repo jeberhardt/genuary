@@ -1,0 +1,13 @@
+// The day's ideas, in the order they are listed. The day's page picks number (seed % how many there are),
+// so add new ones at the end.
+window.DAY = {
+  day: 1,
+  theme: 'No AI could do this.',
+  ideas: [
+    { folder: 'nobody-drew-that', title: 'Nobody Drew That', about: 'The large shapes are not on the screen. You are making them up.' },
+    { folder: 'will-it-stop', title: 'Will It Stop?', about: 'Small programs run side by side. No method can tell, for every program, whether it will ever finish.' },
+    { folder: 'a-ring-for-every-beat', title: 'A Ring for Every Beat', about: 'Find your pulse and tap along. Your heart grows the tree.' },
+    { folder: 'stand-up', title: 'Stand Up', about: 'A stadium wave needs bodies in seats. Tap the crowd to start one.' },
+    { folder: 'made-by-hand', title: 'Made by Hand', about: 'Crochet that ruffles by itself. Nearly all real crochet is still worked by hand.' },
+  ],
+};

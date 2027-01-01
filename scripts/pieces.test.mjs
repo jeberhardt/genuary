@@ -47,6 +47,15 @@ test('a saved piece opens with exactly the values it was saved with', async () =
   assert.deepEqual((await (await open(id)).json()).values, values);
 });
 
+test('a piece made from one of a day\'s ideas can be saved', async () => {
+  const idea = `${sketch}/some-idea`;
+  mkdirSync(join(site, idea), { recursive: true });
+  writeFileSync(join(site, idea, 'index.html'), '');
+  const { id, url } = await (await save({ sketch: idea })).json();
+  assert.equal(url, `/${idea}/?piece=${id}`);
+  assert.equal((await save({ sketch: `${idea}/deeper` })).status, 400);
+});
+
 test('saving the same piece twice stores it once', async () => {
   const first = await (await save()).json();
   const second = await save();

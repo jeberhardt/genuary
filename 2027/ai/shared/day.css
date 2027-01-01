@@ -1,0 +1,14 @@
+/* The list of a day's ideas. It matches the gallery page. */
+:root { color-scheme: light dark; }
+body { margin: 0; padding: 2rem clamp(1rem, 4vw, 4rem) 4rem; font: 1rem/1.45 system-ui, sans-serif; background: light-dark(#fff, #111); color: light-dark(#111, #eee); }
+h1 { margin: 0 0 .25rem; font-size: 2rem; line-height: 1.15; }
+p { margin: 0; max-width: 38rem; }
+a { color: inherit; text-underline-offset: .2em; }
+nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: .5rem 0 1.5rem; }
+nav a { padding: .65rem 0; font-weight: 700; }
+ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.25rem 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr)); }
+li a { display: block; text-decoration: none; }
+img { display: block; width: 100%; height: auto; background: light-dark(#efefef, #1d1d1d); }
+h2 { margin: .7rem 0 .2rem; font-size: 1.125rem; }
+li a:hover h2, li a:focus-visible h2 { text-decoration: underline; }
+a:focus-visible { outline: 3px solid; outline-offset: 3px; }

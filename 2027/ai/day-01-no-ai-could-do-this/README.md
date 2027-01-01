@@ -1,0 +1,15 @@
+# Day 1: No AI could do this
+
+Five answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
+
+| Idea | Why no AI could do it | Preview values |
+| --- | --- | --- |
+| [Nobody Drew That](nobody-drew-that/) | The shapes exist only in the eye of the person looking | Seed 8, frame 700 |
+| [Will It Stop?](will-it-stop/) | It is proved that no method can tell, for every program, whether it will stop | Seed 4, frame 1,200 |
+| [A Ring for Every Beat](a-ring-for-every-beat/) | It asks for a heartbeat | Seed 8, frame 300 |
+| [Stand Up](stand-up/) | It takes bodies in seats | Seed 2, frame 20 |
+| [Made by Hand](made-by-hand/) | Nearly all true crochet is still worked by hand | Seed 5, frame 2,600 |
+
+Every preview is 800 × 800 at pixel density 1, with the idea's own palette, the starting settings, no taps and version 1. The day's preview is a strip from each.
+
+The rules, their sources and the places where chance enters are in each sketch's "Controls and rules" panel, and in the call to `Piece.setup()` in its `sketch.js`.

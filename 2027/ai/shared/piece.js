@@ -33,6 +33,31 @@ window.Piece = (() => {
   // The only chance that isn't drawn from the seed is the choice of the seed itself, and it is recorded.
   const newSeed = () => crypto.getRandomValues(new Uint32Array(1))[0] % 1e8;
 
+  // ---- Address ------------------------------------------------------------------------------
+
+  // The address carries the seed, so that reloading or sharing it starts from the same one. When the
+  // day's page picked this idea, `of` is how many it picked from: the idea is number seed % of.
+  const address = new URLSearchParams(location.search);
+  const addressSeed = () => (/^\d{1,8}$/.test(address.get('seed') ?? '') ? Number(address.get('seed')) : null);
+
+  function rememberSeed() {
+    for (const name of ['piece', 'of']) if (values.seed !== addressSeed()) address.delete(name);
+    address.set('seed', values.seed);
+    history.replaceState(null, '', `?${address}`);
+  }
+
+  // Where this idea sits among the day's ideas, on pages that load the day's ideas.js.
+  function place() {
+    const ideas = window.DAY?.ideas ?? [];
+    const index = ideas.findIndex(({ folder }) => location.pathname.split('/').includes(folder));
+    if (index < 0) return null;
+    const of = Number(address.get('of'));
+    const picked = of > 0 && values.seed === addressSeed() && values.seed % of === index;
+    return { index, count: ideas.length, text: picked
+      ? `${index + 1} of ${of}, picked at random by the seed: ${values.seed} divided by ${of} leaves ${index}`
+      : `${index + 1} of ${ideas.length}` };
+  }
+
   // ---- Recorded values ----------------------------------------------------------------------
 
   function windowSize() {
@@ -163,6 +188,7 @@ window.Piece = (() => {
     const show = (on) => {
       panel.hidden = !on;
       open.hidden = on;
+      if (corner) corner.hidden = on;
       (on ? close : open).focus({ preventScroll: true });
     };
     const close = button('Close', () => show(false));
@@ -195,11 +221,23 @@ window.Piece = (() => {
     const fresh = button('New piece', () => {
       framed = false;
       Object.assign(values, windowSize(), { seed: newSeed(), events: [] });
+      rememberSeed();
       rebuild(0);
       setPlaying(true);
     });
     const actions = el('div', { className: 'piece-actions' }, fresh, again, play);
     if (document.fullscreenEnabled) actions.append(button('Full screen (F)', toggleFullScreen));
+
+    const ideas = place();
+    const links = [];
+    const allIdeas = () => el('a', { href: '../?all', textContent: `All ${ideas.count} ideas` });
+    const corner = ideas ? allIdeas() : null;
+    if (ideas) {
+      corner.className = 'piece-ideas';
+      const other = el('a', { href: `../?not=${window.DAY.ideas[ideas.index].folder}`, textContent: 'Another idea at random' });
+      links.push(el('nav', { className: 'piece-links' }, allIdeas(), other));
+      document.body.append(corner);
+    }
 
     const record = el('dl');
     const saveSlot = el('div');
@@ -208,6 +246,7 @@ window.Piece = (() => {
         el('p', { textContent: `Day ${sketch.day}. ${sketch.theme}` })), close),
       el('p', { textContent: sketch.hint }),
       actions,
+      ...links,
       saveSlot,
       el('fieldset', {}, el('legend', { textContent: 'Palette' }), ...swatches.map((s) => s.label)),
       ...sliders.map((s) => s.label),
@@ -227,6 +266,7 @@ window.Piece = (() => {
       const { seed, palette, settings, width, height, pixelDensity: density, events } = values;
       const rows = [
         ['Seed', seed],
+        ...(ideas ? [['Idea', place().text]] : []),
         ['Palette', `${palette.name}: ${palette.colors.join(' ')}`],
         ...sketch.settings.map(({ name, label }) => [label, settings[name]]),
         ['Canvas', `${width} × ${height}, pixel density ${density}`],
@@ -270,13 +310,14 @@ window.Piece = (() => {
     sketch = { settings: [], length: 36000, ...definition };
     palettes = [sketch.palette, ...window.SHARED_PALETTES];
     values = {
-      seed: newSeed(),
+      seed: addressSeed() ?? newSeed(),
       palette: structuredClone(sketch.palette),
       settings: Object.fromEntries(sketch.settings.map(({ name, value }) => [name, value])),
       ...windowSize(),
       frame: 0,
       events: [],
     };
+    if (!address.has('piece')) rememberSeed();
     pixelDensity(values.pixelDensity);
     canvas = createCanvas(values.width, values.height).elt;
     frameRate(60); // the same pace on faster screens
