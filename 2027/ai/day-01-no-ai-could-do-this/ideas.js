@@ -15,5 +15,6 @@ window.DAY = {
     { folder: 'wet-paint', title: 'Wet Paint', about: 'The sign says not to touch. An AI would do as it was told.' },
     { folder: 'nothing-to-read', title: 'Nothing to Read', about: 'Handwriting that looks like a language and means nothing. An AI would tell you what it says.' },
     { folder: 'wait-for-it', title: 'Wait for It', about: 'A bell, and the gears that will ring it one day.' },
+    { folder: 'trust-me', title: 'Trust Me', about: 'Neighbours decide whether to cooperate or cheat, by copying whoever did best.' },
   ],
 };
