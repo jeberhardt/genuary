@@ -19,5 +19,6 @@ window.DAY = {
     { folder: 'too-close-to-call', title: 'Too Close to Call', about: 'A pendulum swings over magnets. Two starts a hair apart can end in different places.' },
     { folder: 'keep-off-the-grass', title: 'Keep Off the Grass', about: 'Nobody plans these paths. People wear them into the ground by walking where others have.' },
     { folder: 'feel-the-note', title: 'Feel the Note', about: 'Sand on a shaking metal plate slides away from every part that moves.' },
+    { folder: 'it-takes-years', title: 'It Takes Years', about: 'A glaze under tension cracks for the rest of its life. Each crack runs until it meets an older one.' },
   ],
 };
