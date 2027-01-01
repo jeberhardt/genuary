@@ -1,6 +1,6 @@
 # genuary
 
-Sketches for [Genuary](https://genuary.art/), published as a static site on Vercel.
+Sketches for [Genuary](https://genuary.art/), published at [genuary.eberhardt.ca](https://genuary.eberhardt.ca/) as a static site on Vercel.
 
 ## Adding a sketch
 
