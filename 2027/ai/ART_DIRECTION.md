@@ -22,6 +22,16 @@ In practice:
 - Pin the p5.js version, because a different version could change the output.
 - Check the third rule before finishing: run the sketch twice with the same values and compare the same frame.
 
+## Interpreting the theme
+
+When creating a sketch, look for ways the theme can be interpreted differently.
+
+In practice:
+
+- Write down several readings of the theme before choosing one, such as literal, metaphorical, historical, personal or contrary.
+- Don't settle for the first or most obvious reading unless it is still the strongest after comparing.
+- When a day has more than one sketch, give each a different reading, not just a different look.
+
 ## Mathematical concepts
 
 Sketches use mathematical concepts where possible.
