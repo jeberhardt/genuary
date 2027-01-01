@@ -4,5 +4,10 @@
   "installCommand": "",
   "buildCommand": "node scripts/build.mjs",
   "outputDirectory": "dist",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "functions": {
+    "api/pieces.js": {
+      "includeFiles": "2027/ai/**/index.html"
+    }
+  }
 }

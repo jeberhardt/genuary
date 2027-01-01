@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const dist = join(root, 'dist');
+const notSketches = new Set(['pieces']); // published, but not listed as a sketch
 const notPublished = new Set(['api', 'dist', 'node_modules', 'scripts']);
 
 const visible = (name) => !name.startsWith('.') && name !== 'node_modules';
@@ -71,7 +72,7 @@ function page(sketches) {
 <body>
 <header>
 <h1>Genuary sketches</h1>
-<p>Code sketches for <a href="https://genuary.art/">Genuary</a>.</p>
+<p>Code sketches for <a href="https://genuary.art/">Genuary</a>. See the <a href="/pieces/">pieces that viewers saved</a>.</p>
 </header>
 <main>
 ${sections.join('\n')}
@@ -92,6 +93,6 @@ for (const name of published) {
   });
 }
 
-const sketches = published.flatMap((name) => findSketches(join(root, name)));
+const sketches = published.filter((name) => !notSketches.has(name)).flatMap((name) => findSketches(join(root, name)));
 writeFileSync(join(dist, 'index.html'), page(sketches));
 console.log(`Built ${sketches.length} sketches into dist/`);

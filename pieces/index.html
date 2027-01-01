@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saved pieces</title>
+<style>
+  :root { color-scheme: light dark; --line: light-dark(#d4d4d4, #3a3a3a); }
+  body { margin: 0; padding: 2rem clamp(1rem, 4vw, 4rem) 4rem; font: 1rem/1.4 system-ui, sans-serif; background: light-dark(#fff, #111); color: light-dark(#111, #eee); }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; }
+  p { margin: 0 0 .25rem; }
+  a { color: inherit; }
+  ol { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 2rem 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr)); }
+  li a { display: block; text-decoration: none; }
+  li a:hover .title, li a:focus-visible .title { text-decoration: underline; }
+  .colors { display: flex; height: 5rem; margin-bottom: .6rem; border: 1px solid var(--line); }
+  .colors span { flex: 1; }
+  .title { font-weight: 700; }
+  .details { font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<header>
+<h1>Saved pieces</h1>
+<p>Pieces that viewers saved, newest first. Opening one runs its sketch again with the same recorded values.</p>
+<p><a href="/">All sketches</a> <a id="all" href="/pieces/" hidden>Pieces from every sketch</a></p>
+</header>
+<main>
+<p id="status" role="status">Loading…</p>
+<ol id="pieces"></ol>
+</main>
+<script>
+  const sketch = new URLSearchParams(location.search).get('sketch');
+  const status = document.getElementById('status');
+  document.getElementById('all').hidden = !sketch;
+
+  function element(tag, className, text = '') {
+    const node = document.createElement(tag);
+    node.className = className;
+    node.textContent = text;
+    return node;
+  }
+
+  // "2027/ai/day-01-short-theme" -> "Day 1, short theme"
+  function sketchName(path) {
+    const [, day, theme] = path.match(/day-(\d+)-?(.*)$/);
+    return `Day ${Number(day)}${theme ? `, ${theme.replaceAll('-', ' ')}` : ''}`;
+  }
+
+  function card(piece) {
+    const a = element('a', '');
+    a.href = `/${piece.sketch}/?piece=${piece.id}`;
+    const colors = element('span', 'colors');
+    for (const color of piece.colors) {
+      const swatch = element('span', '');
+      swatch.style.background = color;
+      colors.append(swatch);
+    }
+    const saved = new Date(piece.savedAt).toLocaleDateString(undefined, { dateStyle: 'medium' });
+    a.append(colors, element('span', 'title', sketchName(piece.sketch)), document.createElement('br'),
+      element('span', 'details', `Seed ${piece.seed}, saved ${saved}`));
+    const li = document.createElement('li');
+    li.append(a);
+    return li;
+  }
+
+  (async () => {
+    try {
+      const response = await fetch(`/api/pieces/${sketch ? `?sketch=${encodeURIComponent(sketch)}` : ''}`);
+      if (!response.ok) throw new Error();
+      const { pieces } = await response.json();
+      document.getElementById('pieces').append(...pieces.map(card));
+      status.textContent = pieces.length ? '' : 'Nothing has been saved yet.';
+    } catch {
+      status.textContent = "The saved pieces couldn't be loaded. Please try again.";
+    }
+  })();
+</script>
+</body>
+</html>
