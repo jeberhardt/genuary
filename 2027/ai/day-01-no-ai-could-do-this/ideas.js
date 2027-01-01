@@ -18,5 +18,6 @@ window.DAY = {
     { folder: 'nothing-to-read', title: 'Nothing to Read', about: 'Handwriting that looks like a language and means nothing. An AI would tell you what it says.' },
     { folder: 'not-a-robot', title: 'Not a Robot', about: 'A test with pictures to choose, and no right answers.' },
     { folder: 'wait-for-it', title: 'Wait for It', about: 'A bell, and the gears that will ring it one day.' },
+    { folder: 'fridge-door', title: 'Fridge Door', about: 'Crayon drawings, held up with magnets.' },
   ],
 };
