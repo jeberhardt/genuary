@@ -21,3 +21,4 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | Test (1) | Not a Robot | CAPTCHA tests | Cosine similarity | Things built from simple pieces, sorted by comparing numbers | A heading and a button over a grid of small pictures |
 | 1 | Wait for It | Gear trains, Arthur Ganson’s Machine with Concrete | Exponential growth of gear ratios | Meshing gears placed by trial and backtracking | One chain winding round the edges and in to the middle |
 | Test (1) | Fridge Door | Children’s drawings | Ornstein–Uhlenbeck process | Wax crayon on rough paper, drawn live | Pages at odd angles in loose rows, either side of a seam |
+| 1 | Trust Me | The prisoner's dilemma, carpets | Spatial game theory | Cells on a grid that copy their best neighbour | Mirrored mosaic of squares, edge to edge |
