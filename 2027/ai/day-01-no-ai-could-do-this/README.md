@@ -1,6 +1,6 @@
 # Day 1: No AI could do this
 
-Twenty answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
+Twenty-one answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
 
 | Idea | Why no AI could do it | Preview values |
 | --- | --- | --- |
@@ -24,6 +24,7 @@ Twenty answers to one theme, each with its own page. The day's page opens one at
 | [Square the Circle](square-the-circle/) | The job has no last step, so no computer can finish it | Seed 15, frame 400 |
 | [Eye Contact](eye-contact/) | It takes two people to meet each other's eyes | Seed 14, frame 700 |
 | [Cast a Shadow](cast-a-shadow/) | You need a body to cast a shadow, and the outline has none | Seed 14, frame 300 |
+| [Break the Rule](break-the-rule/) | A machine keeps to its rule, and the picture needs someone who won't | Seed 19, frame 800 |
 
 Every preview is 800 × 800 at pixel density 1, with the idea's own palette, the starting settings, no taps and version 1. The day's preview is a strip from each.
 
