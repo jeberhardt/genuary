@@ -1,6 +1,6 @@
 # Day 1: No AI could do this
 
-Twenty-one answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
+Twenty-four answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
 
 | Idea | Why no AI could do it | Preview values |
 | --- | --- | --- |
@@ -25,6 +25,9 @@ Twenty-one answers to one theme, each with its own page. The day's page opens on
 | [Eye Contact](eye-contact/) | It takes two people to meet each other's eyes | Seed 14, frame 700 |
 | [Cast a Shadow](cast-a-shadow/) | You need a body to cast a shadow, and the outline has none | Seed 14, frame 300 |
 | [Break the Rule](break-the-rule/) | A machine keeps to its rule, and the picture needs someone who won't | Seed 19, frame 800 |
+| [Get Dizzy](get-dizzy/) | Dizziness starts in the ears, and an AI has none | Seed 15, frame 300 |
+| [Love Triangle](love-triangle/) | Nobody can be this foolish without a heart | Seed 16, frame 400 |
+| [Clap Along](clap-along/) | You need hands, and neighbours, to clap along | Seed 16, frame 600 |
 
 Every preview is 800 × 800 at pixel density 1, with the idea's own palette, the starting settings, no taps and version 1. The day's preview is a strip from each.
 
