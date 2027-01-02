@@ -31,3 +31,6 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | 1 | Eye Contact | Round eyes that look for each other | Matching, line of sight | Circles that lean towards a target and pair up when it is mutual | Large and small ringed circles joined by bars |
 | 1 | Cast a Shadow | Shadows of two coloured lamps | Central projection, overlapping regions | Corners thrown from a moving light onto a flat table | Bold flat shapes that fan out from two points |
 | 1 | Break the Rule | Sierpinski triangles | Cellular automaton, fractals | Rows of tiles worked out from the row before | Scrolling field of triangles, diamonds, discs or arches |
+| 1 | Get Dizzy | Fairground wheels, Op Art | Rotation by a fraction | Rings of equal pieces, each turned a fixed amount further | Whirling discs in square tiles, edge to edge |
+| 1 | Love Triangle | Op Art spirals, string art | Curves of pursuit, the mice problem | Triangles drawn inside each other, each turned by one step | Triangles with twisting stripes, edge to edge |
+| 1 | Clap Along | Applause in a concert hall | Pulse-coupled oscillators | Clocks that hurry when the one next door strikes | Grid of split discs on blocks of colour |

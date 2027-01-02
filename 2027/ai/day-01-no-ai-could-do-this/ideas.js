@@ -25,5 +25,8 @@ window.DAY = {
     { folder: 'eye-contact', title: 'Eye Contact', about: 'Every eye looks around for another one that looks back.' },
     { folder: 'cast-a-shadow', title: 'Cast a Shadow', about: 'Two lamps circle a table of blocks. Only the outline has no shadow.' },
     { folder: 'break-the-rule', title: 'Break the Rule', about: 'Follow the rule and the page stays blank. Break it once and triangles pour out.' },
+    { folder: 'get-dizzy', title: 'Get Dizzy', about: 'Rings inside rings, each turning a little faster than the one around it.' },
+    { folder: 'love-triangle', title: 'Love Triangle', about: 'Three people each walk towards the next one, who is walking towards somebody else.' },
+    { folder: 'clap-along', title: 'Clap Along', about: 'Everybody claps in their own time, until they fall into one beat.' },
   ],
 };
