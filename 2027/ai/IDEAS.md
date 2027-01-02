@@ -34,3 +34,6 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | 1 | Get Dizzy | Fairground wheels, Op Art | Rotation by a fraction | Rings of equal pieces, each turned a fixed amount further | Whirling discs in square tiles, edge to edge |
 | 1 | Love Triangle | Op Art spirals, string art | Curves of pursuit, the mice problem | Triangles drawn inside each other, each turned by one step | Triangles with twisting stripes, edge to edge |
 | 1 | Clap Along | Applause in a concert hall | Pulse-coupled oscillators | Clocks that hurry when the one next door strikes | Grid of split discs on blocks of colour |
+| 1 | Personal Space | Crowded lifts, stained glass | Voronoi diagrams, Lloyd's algorithm | Ground divided by who is nearest, again and again | Cells with nested outlines, edge to edge |
+| 1 | The Least Likely | Labyrinths, brain coral | Minority game, antiferromagnets | Tiles that change to the rarest colour in sight | Rounded stripes that bend and branch, edge to edge |
+| 1 | Your Mother’s Eyes | Masks, family trees | Heredity, genetic drift | Faces put together from seven inherited parts | Scrolling rows of simple faces, shifted like bricks |
