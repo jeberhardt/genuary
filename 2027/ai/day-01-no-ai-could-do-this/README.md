@@ -1,6 +1,6 @@
 # Day 1: No AI could do this
 
-Seventeen answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
+Eighteen answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
 
 | Idea | Why no AI could do it | Preview values |
 | --- | --- | --- |
@@ -21,6 +21,7 @@ Seventeen answers to one theme, each with its own page. The day's page opens one
 | [Feel the Note](feel-the-note/) | Sand has a body to feel a note with, and an AI has none | Seed 17, frame 480 |
 | [It Takes Years](it-takes-years/) | An AI is made all at once and never ages, while a glaze cracks for years | Seed 13, frame 1,500 |
 | [Two Left Over](two-left-over/) | It was proved that these dominoes can never cover the board | Seed 15, frame 900 |
+| [Square the Circle](square-the-circle/) | The job has no last step, so no computer can finish it | Seed 15, frame 400 |
 
 Every preview is 800 × 800 at pixel density 1, with the idea's own palette, the starting settings, no taps and version 1. The day's preview is a strip from each.
 

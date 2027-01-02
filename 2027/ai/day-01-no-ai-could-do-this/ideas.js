@@ -21,5 +21,6 @@ window.DAY = {
     { folder: 'feel-the-note', title: 'Feel the Note', about: 'Sand on a shaking metal plate slides away from every part that moves.' },
     { folder: 'it-takes-years', title: 'It Takes Years', about: 'A glaze under tension cracks for the rest of its life. Each crack runs until it meets an older one.' },
     { folder: 'two-left-over', title: 'Two Left Over', about: 'Every domino covers a round square and a plain one. Two round ones are always left.' },
+    { folder: 'square-the-circle', title: 'Square the Circle', about: 'Fill a circle with squares, always the biggest that fits. It is never full.' },
   ],
 };

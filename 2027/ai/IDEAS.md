@@ -27,3 +27,4 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | 1 | Feel the Note | Sand figures, Chladni plates | Standing waves, resonance | Grains that hop further where a plate moves more | One two-tone plate, whole, round or three-sided |
 | 1 | It Takes Years | Crackled glaze, Ge ware | Hierarchical subdivision, tension fields | Polygons split by cracks that steer to right angles | Patchwork of curved pieces, edge to edge |
 | 1 | Two Left Over | Dominoes on a chessboard | Proof by colouring, matchings | Dominoes that swing around one end to fill a gap | Brickwork of round-ended bars, edge to edge |
+| 1 | Square the Circle | Squares packed in a circle | Method of exhaustion, greedy packing | The biggest empty square found again and again on a fine grid | Round mosaics with a number in the largest square |
