@@ -1,6 +1,6 @@
 # Day 1: No AI could do this
 
-Nineteen answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
+Twenty answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
 
 | Idea | Why no AI could do it | Preview values |
 | --- | --- | --- |
@@ -23,6 +23,7 @@ Nineteen answers to one theme, each with its own page. The day's page opens one 
 | [Two Left Over](two-left-over/) | It was proved that these dominoes can never cover the board | Seed 15, frame 900 |
 | [Square the Circle](square-the-circle/) | The job has no last step, so no computer can finish it | Seed 15, frame 400 |
 | [Eye Contact](eye-contact/) | It takes two people to meet each other's eyes | Seed 14, frame 700 |
+| [Cast a Shadow](cast-a-shadow/) | You need a body to cast a shadow, and the outline has none | Seed 14, frame 300 |
 
 Every preview is 800 × 800 at pixel density 1, with the idea's own palette, the starting settings, no taps and version 1. The day's preview is a strip from each.
 

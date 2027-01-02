@@ -29,3 +29,4 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | 1 | Two Left Over | Dominoes on a chessboard | Proof by colouring, matchings | Dominoes that swing around one end to fill a gap | Brickwork of round-ended bars, edge to edge |
 | 1 | Square the Circle | Squares packed in a circle | Method of exhaustion, greedy packing | The biggest empty square found again and again on a fine grid | Round mosaics with a number in the largest square |
 | 1 | Eye Contact | Round eyes that look for each other | Matching, line of sight | Circles that lean towards a target and pair up when it is mutual | Large and small ringed circles joined by bars |
+| 1 | Cast a Shadow | Shadows of two coloured lamps | Central projection, overlapping regions | Corners thrown from a moving light onto a flat table | Bold flat shapes that fan out from two points |
