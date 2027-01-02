@@ -26,3 +26,4 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | 1 | Keep Off the Grass | Trodden paths, contour map | Active walker model, reinforcement | Walkers that wear the ground they follow | Network between gates, stripes to the edge |
 | 1 | Feel the Note | Sand figures, Chladni plates | Standing waves, resonance | Grains that hop further where a plate moves more | One two-tone plate, whole, round or three-sided |
 | 1 | It Takes Years | Crackled glaze, Ge ware | Hierarchical subdivision, tension fields | Polygons split by cracks that steer to right angles | Patchwork of curved pieces, edge to edge |
+| 1 | Two Left Over | Dominoes on a chessboard | Proof by colouring, matchings | Dominoes that swing around one end to fill a gap | Brickwork of round-ended bars, edge to edge |
