@@ -37,3 +37,7 @@ Every idea made for Genuary 2027. Check a new one against this list before start
 | 1 | Personal Space | Crowded lifts, stained glass | Voronoi diagrams, Lloyd's algorithm | Ground divided by who is nearest, again and again | Cells with nested outlines, edge to edge |
 | 1 | The Least Likely | Labyrinths, brain coral | Minority game, antiferromagnets | Tiles that change to the rarest colour in sight | Rounded stripes that bend and branch, edge to edge |
 | 1 | Your Mother’s Eyes | Masks, family trees | Heredity, genetic drift | Faces put together from seven inherited parts | Scrolling rows of simple faces, shifted like bricks |
+| 1 | The Long Way Home | Around the outside of a random tree | Hamiltonian cycle | Canvas paths with rounded corners | One thick line that fills the page |
+| 1 | Fold It | Every fold brings one corner to another point | Reflection | Layers with their own affine transforms | A figure on every square |
+| 1 | Take a Breath | Everything grows until it touches | Packing | Distance measured in the form of the shape | Large and small shapes that make room for each other |
+| 1 | Weigh Something | A tree of bars | The law of the lever | Recursion | A mobile that fills the page |

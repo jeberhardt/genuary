@@ -31,5 +31,9 @@ window.DAY = {
     { folder: 'personal-space', title: 'Personal Space', about: 'Everybody walks to the middle of their own ground, and everyone else has to move up.' },
     { folder: 'the-least-likely', title: 'The Least Likely', about: 'Every tile picks the colour that it sees the least around it.' },
     { folder: 'your-mothers-eyes', title: 'Your Mother’s Eyes', about: 'Every part of every face is copied from one of two parents.' },
+    { folder: 'the-long-way-home', title: 'The Long Way Home', about: 'One road past every door in town, to a shop that is right next to the house.' },
+    { folder: 'fold-it', title: 'Fold It', about: 'A sheet of paper, folded one corner at a time and then opened again.' },
+    { folder: 'take-a-breath', title: 'Take a Breath', about: 'Everyone breathes in until they bump into somebody.' },
+    { folder: 'weigh-something', title: 'Weigh Something', about: 'A mobile in which every bar finds the one point where it is level.' },
   ],
 };

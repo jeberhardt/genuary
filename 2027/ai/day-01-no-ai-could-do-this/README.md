@@ -1,6 +1,6 @@
 # Day 1: No AI could do this
 
-Twenty-seven answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
+Thirty-one answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
 
 | Idea | Why no AI could do it | Preview values |
 | --- | --- | --- |
@@ -31,6 +31,10 @@ Twenty-seven answers to one theme, each with its own page. The day's page opens 
 | [Personal Space](personal-space/) | Every body needs a place of its own, and an AI has no body | Seed 20, frame 700 |
 | [The Least Likely](the-least-likely/) | An AI picks what is most likely, and these tiles do the opposite | Seed 17, frame 900 |
 | [Your Mother’s Eyes](your-mothers-eyes/) | Nobody will ever say that an AI has its mother's eyes | Seed 12, frame 900 |
+| [The Long Way Home](the-long-way-home/) | An AI gives you the fastest way. Only people take the long way home for no reason at all | Seed 13, frame 850 |
+| [Fold It](fold-it/) | A child can fold a sheet of paper. An AI has no fingers and no paper | Seed 12, frame 560 |
+| [Take a Breath](take-a-breath/) | We breathe about twenty thousand times a day. An AI has never done it once | Seed 12, frame 500 |
+| [Weigh Something](weigh-something/) | You can feel which of two things is heavier. An AI has never been pulled down by anything | Seed 18, frame 450 |
 
 Every preview is 800 × 800 at pixel density 1, with the idea's own palette, the starting settings, no taps and version 1. The day's preview is a strip from each.
 
