@@ -24,5 +24,6 @@ window.DAY = {
     { folder: 'square-the-circle', title: 'Square the Circle', about: 'Fill a circle with squares, always the biggest that fits. It is never full.' },
     { folder: 'eye-contact', title: 'Eye Contact', about: 'Every eye looks around for another one that looks back.' },
     { folder: 'cast-a-shadow', title: 'Cast a Shadow', about: 'Two lamps circle a table of blocks. Only the outline has no shadow.' },
+    { folder: 'break-the-rule', title: 'Break the Rule', about: 'Follow the rule and the page stays blank. Break it once and triangles pour out.' },
   ],
 };
