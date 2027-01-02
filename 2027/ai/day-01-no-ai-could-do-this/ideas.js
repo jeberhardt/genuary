@@ -28,5 +28,8 @@ window.DAY = {
     { folder: 'get-dizzy', title: 'Get Dizzy', about: 'Rings inside rings, each turning a little faster than the one around it.' },
     { folder: 'love-triangle', title: 'Love Triangle', about: 'Three people each walk towards the next one, who is walking towards somebody else.' },
     { folder: 'clap-along', title: 'Clap Along', about: 'Everybody claps in their own time, until they fall into one beat.' },
+    { folder: 'personal-space', title: 'Personal Space', about: 'Everybody walks to the middle of their own ground, and everyone else has to move up.' },
+    { folder: 'the-least-likely', title: 'The Least Likely', about: 'Every tile picks the colour that it sees the least around it.' },
+    { folder: 'your-mothers-eyes', title: 'Your Mother’s Eyes', about: 'Every part of every face is copied from one of two parents.' },
   ],
 };

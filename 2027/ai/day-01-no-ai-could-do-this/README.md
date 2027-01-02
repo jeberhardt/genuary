@@ -1,6 +1,6 @@
 # Day 1: No AI could do this
 
-Twenty-four answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
+Twenty-seven answers to one theme, each with its own page. The day's page opens one at random, and lists them all at `?all`.
 
 | Idea | Why no AI could do it | Preview values |
 | --- | --- | --- |
@@ -28,6 +28,9 @@ Twenty-four answers to one theme, each with its own page. The day's page opens o
 | [Get Dizzy](get-dizzy/) | Dizziness starts in the ears, and an AI has none | Seed 15, frame 300 |
 | [Love Triangle](love-triangle/) | Nobody can be this foolish without a heart | Seed 16, frame 400 |
 | [Clap Along](clap-along/) | You need hands, and neighbours, to clap along | Seed 16, frame 600 |
+| [Personal Space](personal-space/) | Every body needs a place of its own, and an AI has no body | Seed 20, frame 700 |
+| [The Least Likely](the-least-likely/) | An AI picks what is most likely, and these tiles do the opposite | Seed 17, frame 900 |
+| [Your Mother’s Eyes](your-mothers-eyes/) | Nobody will ever say that an AI has its mother's eyes | Seed 12, frame 900 |
 
 Every preview is 800 × 800 at pixel density 1, with the idea's own palette, the starting settings, no taps and version 1. The day's preview is a strip from each.
 
